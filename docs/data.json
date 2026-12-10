@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:35+09:00",
+ "updated_at": "2026-12-10T23:37+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -305,12 +305,51 @@
    "id": "kandatsu",
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
-   "weather": null,
-   "weather_error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+   "weather": {
+    "temp": 6.2,
+    "code": 53,
+    "wind": 7.6,
+    "model_snow_depth_cm": 0,
+    "snow24_cm": 0,
+    "days": [
+     {
+      "date": "2026-12-10",
+      "code": 61,
+      "tmax": 6.5,
+      "tmin": 1.8,
+      "snow_cm": 0.0,
+      "pop": 100
+     },
+     {
+      "date": "2026-12-11",
+      "code": 53,
+      "tmax": 6.8,
+      "tmin": 4.5,
+      "snow_cm": 0.0,
+      "pop": 100
+     },
+     {
+      "date": "2026-12-12",
+      "code": 61,
+      "tmax": 5.7,
+      "tmin": 0.6,
+      "snow_cm": 0.0,
+      "pop": 83
+     }
+    ]
+   },
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
-   "crowd": null
+   "crowd": {
+    "score": 10,
+    "level": 0,
+    "label": "すいている",
+    "reasons": [
+     "平日",
+     "雨予報"
+    ]
+   }
   }
  ]
 }
