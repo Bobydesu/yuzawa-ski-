@@ -1,25 +1,17 @@
 {
- "updated_at": "2026-12-10T23:37+09:00",
+ "updated_at": "2026-12-11T01:45+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 3.8,
-    "code": 53,
-    "wind": 12.3,
+    "temp": 4.7,
+    "code": 51,
+    "wind": 9.4,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 63,
-      "tmax": 4.0,
-      "tmin": 0.0,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -34,7 +26,15 @@
       "tmax": 4.6,
       "tmin": -1.1,
       "snow_cm": 0.07,
-      "pop": 71
+      "pop": 60
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 5.3,
+      "tmin": -1.5,
+      "snow_cm": 0.0,
+      "pop": 15
      }
     ]
    },
@@ -42,11 +42,11 @@
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -56,20 +56,12 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 3.2,
-    "code": 53,
-    "wind": 12.3,
+    "temp": 4.1,
+    "code": 51,
+    "wind": 9.4,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 63,
-      "tmax": 3.4,
-      "tmin": -0.6,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -84,7 +76,15 @@
       "tmax": 4.0,
       "tmin": -1.8,
       "snow_cm": 0.56,
-      "pop": 71
+      "pop": 60
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 4.6,
+      "tmin": -2.1,
+      "snow_cm": 0.0,
+      "pop": 15
      }
     ]
    },
@@ -92,11 +92,11 @@
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -106,20 +106,12 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 6.1,
+    "temp": 6.8,
     "code": 51,
-    "wind": 10.4,
+    "wind": 5.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 61,
-      "tmax": 6.3,
-      "tmin": 2.1,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -134,7 +126,15 @@
       "tmax": 6.8,
       "tmin": 0.9,
       "snow_cm": 0.0,
-      "pop": 83
+      "pop": 78
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 7.1,
+      "tmin": 0.5,
+      "snow_cm": 0.0,
+      "pop": 7
      }
     ]
    },
@@ -142,11 +142,11 @@
    "info_fetched_at": null,
    "info_error": "<urlopen error timed out>",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -156,20 +156,12 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 7.1,
-    "code": 53,
-    "wind": 8.3,
+    "temp": 7.3,
+    "code": 51,
+    "wind": 7.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 61,
-      "tmax": 7.2,
-      "tmin": 2.5,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 61,
@@ -184,7 +176,15 @@
       "tmax": 7.1,
       "tmin": 1.3,
       "snow_cm": 0.0,
-      "pop": 78
+      "pop": 71
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 7.7,
+      "tmin": 0.7,
+      "snow_cm": 0.0,
+      "pop": 7
      }
     ]
    },
@@ -192,11 +192,11 @@
    "info_fetched_at": null,
    "info_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -206,20 +206,12 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 5.5,
-    "code": 53,
-    "wind": 7.6,
+    "temp": 5.7,
+    "code": 51,
+    "wind": 4.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 61,
-      "tmax": 5.8,
-      "tmin": 1.2,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -234,7 +226,15 @@
       "tmax": 5.0,
       "tmin": -0.0,
       "snow_cm": 0.0,
-      "pop": 83
+      "pop": 78
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 6.3,
+      "tmin": -0.4,
+      "snow_cm": 0.0,
+      "pop": 7
      }
     ]
    },
@@ -242,11 +242,11 @@
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -256,20 +256,12 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 6.8,
-    "code": 53,
-    "wind": 7.6,
+    "temp": 7.0,
+    "code": 51,
+    "wind": 4.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 61,
-      "tmax": 7.1,
-      "tmin": 2.5,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -284,7 +276,15 @@
       "tmax": 6.3,
       "tmin": 1.3,
       "snow_cm": 0.0,
-      "pop": 83
+      "pop": 78
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 7.5,
+      "tmin": 0.9,
+      "snow_cm": 0.0,
+      "pop": 7
      }
     ]
    },
@@ -292,11 +292,11 @@
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
@@ -306,20 +306,12 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": 6.2,
-    "code": 53,
-    "wind": 7.6,
+    "temp": 6.3,
+    "code": 51,
+    "wind": 4.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
-     {
-      "date": "2026-12-10",
-      "code": 61,
-      "tmax": 6.5,
-      "tmin": 1.8,
-      "snow_cm": 0.0,
-      "pop": 100
-     },
      {
       "date": "2026-12-11",
       "code": 53,
@@ -334,7 +326,15 @@
       "tmax": 5.7,
       "tmin": 0.6,
       "snow_cm": 0.0,
-      "pop": 83
+      "pop": 78
+     },
+     {
+      "date": "2026-12-13",
+      "code": 3,
+      "tmax": 7.1,
+      "tmin": 0.2,
+      "snow_cm": 0.0,
+      "pop": 7
      }
     ]
    },
@@ -342,11 +342,11 @@
    "info_fetched_at": null,
    "info_error": "HTTP Error 400: Bad Request",
    "crowd": {
-    "score": 10,
-    "level": 0,
-    "label": "すいている",
+    "score": 30,
+    "level": 1,
+    "label": "ややすいている",
     "reasons": [
-     "平日",
+     "休日前",
      "雨予報"
     ]
    }
