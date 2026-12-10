@@ -1,0 +1,16 @@
+[
+  {"id":"naeba","name":"苗場","lat":36.8575,"lon":138.7850,"elevation":1000,
+   "site":"https://www.princehotels.co.jp/ski/naeba/","urls":["https://www.princehotels.co.jp/ski/naeba/"]},
+  {"id":"kagura","name":"かぐら","lat":36.8500,"lon":138.7700,"elevation":1100,
+   "site":"https://www.princehotels.co.jp/ski/kagura/","urls":["https://www.princehotels.co.jp/ski/kagura/"]},
+  {"id":"gala","name":"GALA湯沢","lat":36.9040,"lon":138.8200,"elevation":700,
+   "site":"https://gala.co.jp/","urls":["https://gala.co.jp/"]},
+  {"id":"ishiuchi","name":"石打丸山","lat":36.9590,"lon":138.8830,"elevation":600,
+   "site":"https://ishiuchimaruyama.com/","urls":["https://ishiuchimaruyama.com/"]},
+  {"id":"yuzawakogen","name":"湯沢高原","lat":36.9330,"lon":138.8130,"elevation":800,
+   "site":"https://www.yuzawakogen.com/","urls":["https://www.yuzawakogen.com/"]},
+  {"id":"nakazato","name":"湯沢中里","lat":36.8890,"lon":138.7660,"elevation":600,
+   "site":"https://www.yuzawa-nakazato.com/","urls":["https://www.yuzawa-nakazato.com/"]},
+  {"id":"kandatsu","name":"かんだつ","lat":36.9450,"lon":138.8350,"elevation":700,
+   "site":"https://www.kandatsu.com/","urls":["https://www.kandatsu.com/"]}
+]

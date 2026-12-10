@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>湯沢スキー場ボード</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap">
+<style>
+:root{--bg:#eef2f5;--panel:#fff;--ink:#16222d;--sub:#5d6b78;--line:#d5dde3;--c0:#cfe0ee;--c1:#8fb8d8;--c2:#e6c35c;--c3:#e08a3c;--c4:#c8402f;--off:#e3e8ec;--warn:#9a5b00}
+@media(prefers-color-scheme:dark){:root{--bg:#10171d;--panel:#18222b;--ink:#e8eef3;--sub:#98a7b4;--line:#2a3743;--c0:#3b5a73;--c1:#4f87b3;--c2:#c9a63f;--c3:#d67a2b;--c4:#e0553f;--off:#25313b;--warn:#e0a24a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "BIZ UDPGothic",system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:20px 14px 48px}
+h1{font-size:22px;margin:0 0 2px}
+.meta{color:var(--sub);font-size:13px;margin:0 0 16px}
+.stale{color:var(--warn);font-weight:700}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px}
+.head h2{font-size:18px;margin:0}
+.head a{font-size:13px;color:var(--sub)}
+.wx{margin-left:auto;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px}
+.k{font-size:12px;color:var(--sub)}
+.v{font-size:18px;font-weight:700}
+.v small{font-size:12px;font-weight:400;color:var(--sub)}
+.na{color:var(--sub);font-weight:400}
+.meter{display:flex;gap:3px;margin:4px 0 2px}
+.meter i{flex:1;height:10px;border-radius:2px;background:var(--off)}
+.note{font-size:13px;color:var(--sub);margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+.fc{display:flex;gap:12px;font-size:13px;color:var(--sub);margin-top:6px;flex-wrap:wrap}
+footer{font-size:12px;color:var(--sub);margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+  <h1>湯沢スキー場ボード</h1>
+  <p class="meta" id="meta">読み込み中…</p>
+  <div id="list"></div>
+  <footer>
+    天気・積雪(予測値)は Open-Meteo の格子データで、現地とずれることがあります。実測の積雪・コース・リフト券は公式サイトの表示から自動で読み取っており、読み取れない項目は「—」です。混雑は曜日・祝日・時期・天気からの推定で、実際の来場者数ではありません。お出かけ前に必ず公式サイトで確認してください。
+  </footer>
+</main>
+<script>
+const WX={0:"快晴",1:"晴れ",2:"晴れ時々くもり",3:"くもり",45:"霧",48:"霧",51:"小雨",53:"小雨",55:"雨",56:"着氷性の雨",57:"着氷性の雨",61:"雨",63:"雨",65:"強い雨",66:"凍雨",67:"凍雨",71:"小雪",73:"雪",75:"大雪",77:"霧雪",80:"にわか雨",81:"にわか雨",82:"激しいにわか雨",85:"にわか雪",86:"大雪",95:"雷雨",96:"雷雨",99:"雷雨"};
+const COL=["--c0","--c1","--c2","--c3","--c4"];
+const $=(s)=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function stat(k,val,unit,sub){
+  const d=el("div"); d.append(el("div","k",k));
+  const v=el("div","v");
+  if(val==null||val===""){v.append(el("span","na","—"))}
+  else{v.append(document.createTextNode(val));if(unit)v.append(el("small","",unit))}
+  d.append(v); if(sub)d.append(el("div","k",sub)); return d;
+}
+function pair(a,b){return a==null?null:(b!=null?a+" / "+b:String(a))}
+function card(r){
+  const c=el("section","card"), w=r.weather, i=r.info||{}, cr=r.crowd;
+  const h=el("div","head"); h.append(el("h2","",r.name));
+  const a=el("a","","公式サイト"); if(/^https:\/\//.test(r.site)){a.href=r.site;a.target="_blank";a.rel="noopener"} h.append(a);
+  if(w){h.append(el("div","wx",(WX[w.code]||"—")+" "+Math.round(w.temp)+"℃ 風"+Math.round(w.wind)+"km/h"))}
+  c.append(h);
+  const g=el("div","grid");
+  const depth=i.snow_depth_cm!=null?i.snow_depth_cm:null;
+  g.append(stat("積雪(公式)",depth,"cm",i.new_snow_cm!=null?"新雪 "+i.new_snow_cm+"cm":null));
+  g.append(stat("積雪(予測値)",w&&w.model_snow_depth_cm,"cm",w?"24時間の降雪 "+w.snow24_cm+"cm":null));
+  g.append(stat("コース",pair(i.courses_open,i.courses_total),"本"));
+  g.append(stat("リフト",pair(i.lifts_open,i.lifts_total),"基"));
+  g.append(stat("リフト券 大人1日",i.lift_ticket_yen!=null?i.lift_ticket_yen.toLocaleString():null,"円"));
+  const m=el("div"); m.append(el("div","k","混雑の目安(推定)"));
+  if(cr){
+    const bar=el("div","meter");
+    for(let n=0;n<5;n++){const s=el("i");if(n<=cr.level)s.style.background="var("+COL[cr.level]+")";bar.append(s)}
+    m.append(bar,el("div","v",cr.label)); m.append(el("div","k",cr.reasons.join("・")));
+  }else m.append(el("div","v na","—"));
+  g.append(m); c.append(g);
+  if(w&&w.days.length){
+    const f=el("div","fc");
+    w.days.forEach((d,n)=>{const md=d.date.slice(5).replace("-","/");
+      f.append(el("span","",(n?md:"今日")+" "+(WX[d.code]||"—")+" "+Math.round(d.tmax)+"/"+Math.round(d.tmin)+"℃ 降水"+(d.pop??"—")+"%"))});
+    c.append(f);
+  }
+  const notes=[];
+  if(i.status_note)notes.push(i.status_note);
+  if(i.as_of)notes.push("公式の更新: "+i.as_of);
+  if(r.info_error)notes.push("公式情報の取得に失敗しました"+(r.info_fetched_at?"(前回の取得結果を表示)":""));
+  if(notes.length)c.append(el("div","note",notes.join(" ／ ")));
+  return c;
+}
+async function load(){
+  try{
+    const res=await fetch("data.json?t="+Date.now()); const d=await res.json();
+    const list=$("#list"); list.replaceChildren();
+    if(!d.updated_at||!d.resorts.length){$("#meta").textContent="データがまだありません。Actions の update-data を1回実行してください。";return}
+    const t=new Date(d.updated_at), age=(Date.now()-t)/36e5;
+    const meta=$("#meta"); meta.replaceChildren(document.createTextNode("最終更新 "+t.toLocaleString("ja-JP",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})+"(1時間ごとに自動更新)"));
+    if(age>3)meta.append(el("span","stale"," ・更新が止まっている可能性があります"));
+    d.resorts.forEach(r=>list.append(card(r)));
+  }catch(e){$("#meta").textContent="データを読み込めませんでした。時間をおいて再読み込みしてください。"}
+}
+load(); setInterval(load,10*60*1000);
+</script>
+</body>
+</html>
