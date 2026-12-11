@@ -19,10 +19,24 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; yuzawa-ski-board/1.0)"}
 
 
 def http(url, data=None, headers=None, timeout=30):
-    req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw, cs = r.read(), r.headers.get_content_charset() or "utf-8"
-    return raw.decode(cs, errors="replace")
+    import time
+    for n in range(3):
+        try:
+            req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw, cs = r.read(), r.headers.get_content_charset() or "utf-8"
+            return raw.decode(cs, errors="replace")
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="replace")
+            try:
+                body = json.loads(body)["error"]["message"]
+            except Exception:
+                pass
+            raise RuntimeError(f"HTTP {e.code} {url.split('/')[2]}: {body}"[:120])
+        except Exception:
+            if n == 2:
+                raise
+            time.sleep(3 * (n + 1))
 
 
 class TextOnly(HTMLParser):
