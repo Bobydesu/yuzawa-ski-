@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T19:47+09:00",
+ "updated_at": "2026-12-11T21:32+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 3.6,
-    "code": 51,
-    "wind": 5.1,
+    "temp": 3.0,
+    "code": 2,
+    "wind": 2.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -16,25 +16,25 @@
       "date": "2026-12-11",
       "code": 55,
       "tmax": 7.7,
-      "tmin": 3.1,
+      "tmin": 2.9,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 75,
-      "tmax": 6.4,
-      "tmin": -0.8,
-      "snow_cm": 1.47,
+      "tmax": 4.7,
+      "tmin": -0.9,
+      "snow_cm": 2.17,
       "pop": 75
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 2.1,
-      "tmin": -1.5,
+      "tmin": -1.9,
       "snow_cm": 0.0,
-      "pop": 14
+      "pop": 16
      }
     ]
    },
@@ -56,9 +56,9 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 2.9,
-    "code": 51,
-    "wind": 5.1,
+    "temp": 2.3,
+    "code": 2,
+    "wind": 2.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -66,25 +66,25 @@
       "date": "2026-12-11",
       "code": 55,
       "tmax": 7.1,
-      "tmin": 2.4,
+      "tmin": 2.3,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 75,
-      "tmax": 5.8,
-      "tmin": -1.4,
-      "snow_cm": 3.08,
+      "tmax": 4.1,
+      "tmin": -1.6,
+      "snow_cm": 2.17,
       "pop": 75
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 1.4,
-      "tmin": -2.1,
+      "tmin": -2.5,
       "snow_cm": 0.0,
-      "pop": 14
+      "pop": 16
      }
     ]
    },
@@ -106,9 +106,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 5.5,
-    "code": 51,
-    "wind": 3.6,
+    "temp": 4.9,
+    "code": 2,
+    "wind": 1.9,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -123,18 +123,18 @@
      {
       "date": "2026-12-12",
       "code": 63,
-      "tmax": 7.4,
+      "tmax": 6.0,
       "tmin": 0.7,
       "snow_cm": 0.0,
-      "pop": 91
+      "pop": 100
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 4.0,
-      "tmin": 0.1,
+      "tmin": 0.2,
       "snow_cm": 0.0,
-      "pop": 5
+      "pop": 12
      }
     ]
    },
@@ -156,9 +156,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 6.1,
-    "code": 51,
-    "wind": 2.4,
+    "temp": 5.6,
+    "code": 2,
+    "wind": 2.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -166,25 +166,25 @@
       "date": "2026-12-11",
       "code": 63,
       "tmax": 9.7,
-      "tmin": 5.6,
+      "tmin": 5.2,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 63,
-      "tmax": 7.8,
-      "tmin": 0.8,
+      "tmax": 5.9,
+      "tmin": 0.9,
       "snow_cm": 0.0,
-      "pop": 90
+      "pop": 96
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 4.8,
-      "tmin": 0.3,
+      "tmin": 0.5,
       "snow_cm": 0.0,
-      "pop": 6
+      "pop": 13
      }
     ]
    },
@@ -206,9 +206,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 4.7,
-    "code": 51,
-    "wind": 1.5,
+    "temp": 3.9,
+    "code": 2,
+    "wind": 4.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -216,25 +216,25 @@
       "date": "2026-12-11",
       "code": 61,
       "tmax": 8.2,
-      "tmin": 4.0,
+      "tmin": 3.7,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 63,
-      "tmax": 6.3,
+      "tmax": 4.5,
       "tmin": -0.6,
       "snow_cm": 0.0,
-      "pop": 91
+      "pop": 100
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 3.6,
-      "tmin": -1.2,
+      "tmin": -0.8,
       "snow_cm": 0.0,
-      "pop": 5
+      "pop": 12
      }
     ]
    },
@@ -256,9 +256,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 6.0,
-    "code": 51,
-    "wind": 1.5,
+    "temp": 5.2,
+    "code": 2,
+    "wind": 4.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -266,25 +266,25 @@
       "date": "2026-12-11",
       "code": 61,
       "tmax": 9.5,
-      "tmin": 5.3,
+      "tmin": 5.0,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 63,
-      "tmax": 7.6,
+      "tmax": 5.8,
       "tmin": 0.7,
       "snow_cm": 0.0,
-      "pop": 91
+      "pop": 100
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 4.9,
-      "tmin": 0.1,
+      "tmin": 0.5,
       "snow_cm": 0.0,
-      "pop": 5
+      "pop": 12
      }
     ]
    },
@@ -306,9 +306,9 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": 5.4,
-    "code": 51,
-    "wind": 1.5,
+    "temp": 4.6,
+    "code": 2,
+    "wind": 4.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -316,25 +316,25 @@
       "date": "2026-12-11",
       "code": 61,
       "tmax": 8.8,
-      "tmin": 4.7,
+      "tmin": 4.4,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 63,
-      "tmax": 7.0,
+      "tmax": 5.2,
       "tmin": 0.1,
       "snow_cm": 0.0,
-      "pop": 91
+      "pop": 100
      },
      {
       "date": "2026-12-13",
       "code": 51,
       "tmax": 4.2,
-      "tmin": -0.6,
+      "tmin": -0.2,
       "snow_cm": 0.0,
-      "pop": 5
+      "pop": 12
      }
     ]
    },
