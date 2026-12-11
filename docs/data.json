@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-12T03:29+09:00",
+ "updated_at": "2026-12-12T05:33+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 2.8,
+    "temp": 2.3,
     "code": 2,
     "wind": 4.7,
     "model_snow_depth_cm": 0,
@@ -56,7 +56,7 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 2.2,
+    "temp": 1.6,
     "code": 2,
     "wind": 4.7,
     "model_snow_depth_cm": 0,
@@ -106,9 +106,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 4.9,
-    "code": 2,
-    "wind": 1.9,
+    "temp": 4.4,
+    "code": 1,
+    "wind": 2.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -156,9 +156,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 5.6,
+    "temp": 5.5,
     "code": 2,
-    "wind": 3.1,
+    "wind": 2.4,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -207,8 +207,8 @@
    "site": "https://www.yuzawakogen.com/",
    "weather": {
     "temp": 4.1,
-    "code": 2,
-    "wind": 2.3,
+    "code": 1,
+    "wind": 1.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -257,8 +257,8 @@
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
     "temp": 5.4,
-    "code": 2,
-    "wind": 2.3,
+    "code": 1,
+    "wind": 1.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -307,8 +307,8 @@
    "site": "https://www.kandatsu.com/",
    "weather": {
     "temp": 4.8,
-    "code": 2,
-    "wind": 2.3,
+    "code": 1,
+    "wind": 1.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
