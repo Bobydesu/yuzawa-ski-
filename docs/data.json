@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T16:15+09:00",
+ "updated_at": "2026-12-11T18:00+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 4.0,
+    "temp": 3.7,
     "code": 53,
-    "wind": 6.5,
+    "wind": 6.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -56,9 +56,9 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 3.3,
+    "temp": 3.0,
     "code": 53,
-    "wind": 6.5,
+    "wind": 6.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -106,9 +106,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 5.8,
+    "temp": 5.7,
     "code": 53,
-    "wind": 5.8,
+    "wind": 4.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -140,7 +140,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -156,9 +156,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 6.4,
+    "temp": 6.3,
     "code": 51,
-    "wind": 3.2,
+    "wind": 3.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -206,9 +206,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 5.1,
+    "temp": 5.0,
     "code": 51,
-    "wind": 3.0,
+    "wind": 2.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -256,9 +256,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 6.4,
+    "temp": 6.3,
     "code": 51,
-    "wind": 3.0,
+    "wind": 2.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -308,7 +308,7 @@
    "weather": {
     "temp": 5.7,
     "code": 51,
-    "wind": 3.0,
+    "wind": 2.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
