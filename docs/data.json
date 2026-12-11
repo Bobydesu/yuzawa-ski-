@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T15:48+09:00",
+ "updated_at": "2026-12-11T16:15+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -40,7 +40,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -90,7 +90,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -157,8 +157,8 @@
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
     "temp": 6.4,
-    "code": 53,
-    "wind": 3.3,
+    "code": 51,
+    "wind": 3.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -206,9 +206,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 5.2,
+    "temp": 5.1,
     "code": 51,
-    "wind": 3.3,
+    "wind": 3.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -240,7 +240,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -256,9 +256,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 6.5,
+    "temp": 6.4,
     "code": 51,
-    "wind": 3.3,
+    "wind": 3.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -290,7 +290,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -306,9 +306,9 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": 5.8,
+    "temp": 5.7,
     "code": 51,
-    "wind": 3.3,
+    "wind": 3.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -340,7 +340,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
