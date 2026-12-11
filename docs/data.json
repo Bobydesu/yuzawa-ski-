@@ -1,32 +1,32 @@
 {
- "updated_at": "2026-12-11T07:22+09:00",
+ "updated_at": "2026-12-11T09:15+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 4.6,
-    "code": 1,
-    "wind": 2.2,
+    "temp": 5.0,
+    "code": 3,
+    "wind": 3.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 53,
-      "tmax": 5.2,
-      "tmin": 2.7,
+      "code": 55,
+      "tmax": 5.0,
+      "tmin": 2.9,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
-      "code": 75,
-      "tmax": 5.6,
+      "code": 73,
+      "tmax": 5.9,
       "tmin": -0.9,
-      "snow_cm": 1.12,
-      "pop": 60
+      "snow_cm": 0.7,
+      "pop": 82
      },
      {
       "date": "2026-12-13",
@@ -34,7 +34,7 @@
       "tmax": 3.4,
       "tmin": -1.2,
       "snow_cm": 0.0,
-      "pop": 15
+      "pop": 28
      }
     ]
    },
@@ -56,27 +56,27 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 4.0,
-    "code": 1,
-    "wind": 2.2,
+    "temp": 4.3,
+    "code": 3,
+    "wind": 3.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 53,
-      "tmax": 4.6,
-      "tmin": 2.1,
+      "code": 55,
+      "tmax": 4.4,
+      "tmin": 2.3,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 75,
-      "tmax": 5.0,
+      "tmax": 5.2,
       "tmin": -1.6,
-      "snow_cm": 2.1,
-      "pop": 60
+      "snow_cm": 1.68,
+      "pop": 82
      },
      {
       "date": "2026-12-13",
@@ -84,7 +84,7 @@
       "tmax": 2.8,
       "tmin": -1.8,
       "snow_cm": 0.0,
-      "pop": 15
+      "pop": 28
      }
     ]
    },
@@ -106,27 +106,27 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 5.8,
-    "code": 2,
-    "wind": 1.6,
+    "temp": 6.4,
+    "code": 51,
+    "wind": 1.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 55,
-      "tmax": 6.8,
-      "tmin": 4.7,
+      "code": 61,
+      "tmax": 7.0,
+      "tmin": 4.9,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
       "code": 61,
-      "tmax": 7.3,
+      "tmax": 7.7,
       "tmin": 0.9,
       "snow_cm": 0.0,
-      "pop": 78
+      "pop": 97
      },
      {
       "date": "2026-12-13",
@@ -134,7 +134,7 @@
       "tmax": 5.7,
       "tmin": 0.6,
       "snow_cm": 0.0,
-      "pop": 7
+      "pop": 12
      }
     ]
    },
@@ -156,16 +156,16 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 6.3,
-    "code": 2,
-    "wind": 0.8,
+    "temp": 6.9,
+    "code": 51,
+    "wind": 3.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 61,
-      "tmax": 7.7,
+      "code": 63,
+      "tmax": 7.8,
       "tmin": 5.2,
       "snow_cm": 0.0,
       "pop": 100
@@ -173,10 +173,10 @@
      {
       "date": "2026-12-12",
       "code": 61,
-      "tmax": 7.2,
+      "tmax": 7.8,
       "tmin": 0.9,
       "snow_cm": 0.0,
-      "pop": 71
+      "pop": 87
      },
      {
       "date": "2026-12-13",
@@ -184,7 +184,7 @@
       "tmax": 6.5,
       "tmin": 0.1,
       "snow_cm": 0.0,
-      "pop": 7
+      "pop": 15
      }
     ]
    },
@@ -206,27 +206,27 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 4.8,
-    "code": 2,
-    "wind": 2.5,
+    "temp": 5.1,
+    "code": 51,
+    "wind": 2.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 55,
+      "code": 61,
       "tmax": 6.0,
-      "tmin": 3.7,
+      "tmin": 3.8,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
-      "code": 61,
-      "tmax": 5.4,
+      "code": 55,
+      "tmax": 5.9,
       "tmin": -0.1,
       "snow_cm": 0.0,
-      "pop": 78
+      "pop": 97
      },
      {
       "date": "2026-12-13",
@@ -234,7 +234,7 @@
       "tmax": 5.3,
       "tmin": -0.4,
       "snow_cm": 0.0,
-      "pop": 7
+      "pop": 12
      }
     ]
    },
@@ -256,27 +256,27 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 6.1,
-    "code": 2,
-    "wind": 2.5,
+    "temp": 6.4,
+    "code": 51,
+    "wind": 2.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 55,
+      "code": 61,
       "tmax": 7.3,
-      "tmin": 5.0,
+      "tmin": 5.1,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
-      "code": 61,
-      "tmax": 6.7,
+      "code": 55,
+      "tmax": 7.2,
       "tmin": 1.2,
       "snow_cm": 0.0,
-      "pop": 78
+      "pop": 97
      },
      {
       "date": "2026-12-13",
@@ -284,7 +284,7 @@
       "tmax": 6.6,
       "tmin": 0.9,
       "snow_cm": 0.0,
-      "pop": 7
+      "pop": 12
      }
     ]
    },
@@ -306,27 +306,27 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": 5.5,
-    "code": 2,
-    "wind": 2.5,
+    "temp": 5.8,
+    "code": 51,
+    "wind": 2.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-11",
-      "code": 55,
+      "code": 61,
       "tmax": 6.7,
-      "tmin": 4.4,
+      "tmin": 4.5,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-12",
-      "code": 61,
-      "tmax": 6.1,
+      "code": 55,
+      "tmax": 6.5,
       "tmin": 0.5,
       "snow_cm": 0.0,
-      "pop": 78
+      "pop": 97
      },
      {
       "date": "2026-12-13",
@@ -334,13 +334,13 @@
       "tmax": 6.0,
       "tmin": 0.2,
       "snow_cm": 0.0,
-      "pop": 7
+      "pop": 12
      }
     ]
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP Error 400: Bad Request",
+   "info_error": "<urlopen error timed out>",
    "crowd": {
     "score": 30,
     "level": 1,
