@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T05:25+09:00",
+ "updated_at": "2026-12-13T07:19+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -104,9 +104,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 1.3,
+    "temp": 1.2,
     "code": 1,
-    "wind": 2.1,
+    "wind": 3.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -153,9 +153,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 1.4,
-    "code": 2,
-    "wind": 3.8,
+    "temp": 1.7,
+    "code": 1,
+    "wind": 5.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -202,9 +202,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 0.2,
-    "code": 2,
-    "wind": 3.4,
+    "temp": 0.3,
+    "code": 1,
+    "wind": 4.7,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -251,9 +251,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 1.5,
-    "code": 2,
-    "wind": 3.4,
+    "temp": 1.6,
+    "code": 1,
+    "wind": 4.7,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -301,8 +301,8 @@
    "site": "https://www.kandatsu.com/",
    "weather": {
     "temp": 0.9,
-    "code": 2,
-    "wind": 3.4,
+    "code": 1,
+    "wind": 4.7,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
