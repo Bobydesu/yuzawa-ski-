@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T05:28+09:00",
+ "updated_at": "2026-12-15T07:12+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -38,6 +38,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -87,6 +88,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -136,9 +138,10 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 10,
     "level": 0,
@@ -186,9 +189,10 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "<urlopen error [Errno 113] No route to host>",
    "crowd": {
     "score": 10,
     "level": 0,
@@ -236,6 +240,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -286,6 +291,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -336,6 +342,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 429 api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
