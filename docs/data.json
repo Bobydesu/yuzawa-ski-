@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-17T07:40+09:00",
+ "updated_at": "2026-12-17T08:39+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 1.6,
-    "code": 55,
-    "wind": 12.9,
+    "temp": 2.3,
+    "code": 61,
+    "wind": 15.5,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
       "code": 61,
-      "tmax": 7.5,
-      "tmin": 1.3,
+      "tmax": 8.0,
+      "tmin": 1.0,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 3.9,
+      "tmax": 4.3,
       "tmin": 0.4,
       "snow_cm": 0.0,
       "pop": 69
@@ -34,11 +34,10 @@
       "tmax": 1.1,
       "tmin": -3.0,
       "snow_cm": 5.04,
-      "pop": 41
+      "pop": 43
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -57,24 +56,24 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 1.0,
-    "code": 55,
-    "wind": 12.9,
+    "temp": 1.6,
+    "code": 61,
+    "wind": 15.5,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
       "code": 61,
-      "tmax": 6.9,
-      "tmin": 0.6,
+      "tmax": 7.3,
+      "tmin": 0.4,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 3.2,
+      "tmax": 3.6,
       "tmin": -0.3,
       "snow_cm": 0.0,
       "pop": 69
@@ -85,11 +84,10 @@
       "tmax": 0.4,
       "tmin": -3.6,
       "snow_cm": 5.53,
-      "pop": 41
+      "pop": 43
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -108,27 +106,27 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 4.3,
-    "code": 53,
-    "wind": 11.0,
+    "temp": 5.1,
+    "code": 55,
+    "wind": 14.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
       "code": 61,
-      "tmax": 9.7,
-      "tmin": 3.9,
+      "tmax": 9.8,
+      "tmin": 3.8,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 5.6,
-      "tmin": 2.3,
+      "tmax": 6.1,
+      "tmin": 2.5,
       "snow_cm": 0.0,
-      "pop": 98
+      "pop": 99
      },
      {
       "date": "2026-12-19",
@@ -140,7 +138,6 @@
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -159,16 +156,16 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 5.2,
+    "temp": 6.4,
     "code": 51,
-    "wind": 12.0,
+    "wind": 13.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
-      "code": 61,
-      "tmax": 10.5,
+      "code": 55,
+      "tmax": 10.9,
       "tmin": 4.6,
       "snow_cm": 0.0,
       "pop": 100
@@ -176,8 +173,8 @@
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 6.0,
-      "tmin": 3.1,
+      "tmax": 6.5,
+      "tmin": 3.0,
       "snow_cm": 0.0,
       "pop": 100
      },
@@ -191,7 +188,6 @@
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"error\":true,\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
@@ -210,16 +206,16 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 3.9,
+    "temp": 5.1,
     "code": 53,
-    "wind": 9.5,
+    "wind": 12.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
-      "code": 61,
-      "tmax": 8.6,
+      "code": 55,
+      "tmax": 8.7,
       "tmin": 3.7,
       "snow_cm": 0.0,
       "pop": 100
@@ -227,10 +223,10 @@
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 5.0,
+      "tmax": 5.5,
       "tmin": 2.1,
       "snow_cm": 0.0,
-      "pop": 98
+      "pop": 99
      },
      {
       "date": "2026-12-19",
@@ -242,7 +238,6 @@
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -261,16 +256,16 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 5.2,
+    "temp": 6.4,
     "code": 53,
-    "wind": 9.5,
+    "wind": 12.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
-      "code": 61,
-      "tmax": 9.9,
+      "code": 55,
+      "tmax": 10.0,
       "tmin": 5.0,
       "snow_cm": 0.0,
       "pop": 100
@@ -278,10 +273,10 @@
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 6.3,
+      "tmax": 6.8,
       "tmin": 3.4,
       "snow_cm": 0.0,
-      "pop": 98
+      "pop": 99
      },
      {
       "date": "2026-12-19",
@@ -293,7 +288,6 @@
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -312,16 +306,16 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": 4.5,
+    "temp": 5.7,
     "code": 53,
-    "wind": 9.5,
+    "wind": 12.1,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-17",
-      "code": 61,
-      "tmax": 9.2,
+      "code": 55,
+      "tmax": 9.4,
       "tmin": 4.3,
       "snow_cm": 0.0,
       "pop": 100
@@ -329,10 +323,10 @@
      {
       "date": "2026-12-18",
       "code": 51,
-      "tmax": 5.6,
+      "tmax": 6.1,
       "tmin": 2.7,
       "snow_cm": 0.0,
-      "pop": 98
+      "pop": 99
      },
      {
       "date": "2026-12-19",
@@ -344,7 +338,6 @@
      }
     ]
    },
-   "weather_error": "HTTP 429 api.open-meteo.com: {\"reason\":\"Daily API request limit exceeded. Please try again tomorrow.\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
