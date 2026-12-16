@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T00:45+09:00",
+ "updated_at": "2026-12-17T01:46+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 0.6,
+    "temp": 0.5,
     "code": 2,
-    "wind": 12.7,
+    "wind": 12.4,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
@@ -58,7 +58,7 @@
    "weather": {
     "temp": -0.1,
     "code": 2,
-    "wind": 12.7,
+    "wind": 12.4,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
@@ -106,7 +106,7 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 3.2,
+    "temp": 3.3,
     "code": 1,
     "wind": 11.7,
     "model_snow_depth_cm": 0,
@@ -156,9 +156,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 4.0,
+    "temp": 4.1,
     "code": 1,
-    "wind": 12.9,
+    "wind": 12.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -206,9 +206,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 3.0,
+    "temp": 3.1,
     "code": 1,
-    "wind": 10.6,
+    "wind": 10.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -256,9 +256,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 4.3,
+    "temp": 4.4,
     "code": 1,
-    "wind": 10.6,
+    "wind": 10.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -308,7 +308,7 @@
    "weather": {
     "temp": 3.7,
     "code": 1,
-    "wind": 10.6,
+    "wind": 10.2,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -340,7 +340,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
+   "info_error": "<urlopen error timed out>",
    "crowd": {
     "score": 10,
     "level": 0,
