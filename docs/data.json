@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T06:40+09:00",
+ "updated_at": "2026-12-19T07:39+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -10,7 +10,7 @@
     "code": 71,
     "wind": 4.3,
     "model_snow_depth_cm": 7,
-    "snow24_cm": 1.4,
+    "snow24_cm": 1.5,
     "days": [
      {
       "date": "2026-12-19",
@@ -56,11 +56,11 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -1.2,
+    "temp": -1.1,
     "code": 71,
     "wind": 4.3,
     "model_snow_depth_cm": 7,
-    "snow24_cm": 3.6,
+    "snow24_cm": 3.7,
     "days": [
      {
       "date": "2026-12-19",
@@ -105,9 +105,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 1.0,
+    "temp": 1.1,
     "code": 51,
-    "wind": 4.0,
+    "wind": 3.6,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
@@ -139,7 +139,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 60,
     "level": 3,
@@ -155,7 +155,7 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 1.5,
+    "temp": 1.7,
     "code": 51,
     "wind": 1.8,
     "model_snow_depth_cm": 2,
@@ -205,9 +205,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 0.1,
+    "temp": 0.2,
     "code": 51,
-    "wind": 2.2,
+    "wind": 2.3,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
@@ -255,9 +255,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 1.4,
+    "temp": 1.5,
     "code": 51,
-    "wind": 2.2,
+    "wind": 2.3,
     "model_snow_depth_cm": 5,
     "snow24_cm": 0,
     "days": [
@@ -307,7 +307,7 @@
    "weather": {
     "temp": 0.8,
     "code": 51,
-    "wind": 2.2,
+    "wind": 2.3,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
