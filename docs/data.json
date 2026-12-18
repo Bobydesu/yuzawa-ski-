@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:42+09:00",
+ "updated_at": "2026-12-19T01:42+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,7 +8,7 @@
    "weather": {
     "temp": 0.3,
     "code": 53,
-    "wind": 8.1,
+    "wind": 7.7,
     "model_snow_depth_cm": 3,
     "snow24_cm": 0,
     "days": [
@@ -57,9 +57,9 @@
    "weather": {
     "temp": -0.3,
     "code": 73,
-    "wind": 8.1,
+    "wind": 7.7,
     "model_snow_depth_cm": 3,
-    "snow24_cm": 0.3,
+    "snow24_cm": 0.8,
     "days": [
      {
       "date": "2026-12-19",
@@ -106,7 +106,7 @@
    "weather": {
     "temp": 2.1,
     "code": 53,
-    "wind": 6.9,
+    "wind": 6.6,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -156,7 +156,7 @@
    "weather": {
     "temp": 2.1,
     "code": 61,
-    "wind": 5.4,
+    "wind": 5.6,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -204,7 +204,7 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 1.2,
+    "temp": 1.1,
     "code": 53,
     "wind": 5.7,
     "model_snow_depth_cm": 1,
@@ -254,7 +254,7 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 2.5,
+    "temp": 2.4,
     "code": 53,
     "wind": 5.7,
     "model_snow_depth_cm": 1,
