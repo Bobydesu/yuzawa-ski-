@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-19T19:38+09:00",
+ "updated_at": "2026-12-19T20:37+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 0.2,
-    "code": 51,
-    "wind": 2.3,
+    "temp": -0.1,
+    "code": 73,
+    "wind": 4.4,
     "model_snow_depth_cm": 5,
     "snow24_cm": 2.4,
     "days": [
@@ -16,25 +16,25 @@
       "date": "2026-12-19",
       "code": 75,
       "tmax": 2.8,
-      "tmin": -1.6,
-      "snow_cm": 2.8,
+      "tmin": -1.0,
+      "snow_cm": 2.87,
       "pop": 98
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": -1.6,
-      "tmin": -5.1,
-      "snow_cm": 13.09,
+      "tmax": -1.0,
+      "tmin": -5.0,
+      "snow_cm": 13.37,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": -0.3,
-      "tmin": -5.7,
-      "snow_cm": 0.7,
-      "pop": 92
+      "tmin": -5.5,
+      "snow_cm": 0.49,
+      "pop": 94
      }
     ]
    },
@@ -56,35 +56,35 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -0.5,
-    "code": 71,
-    "wind": 2.3,
+    "temp": -0.8,
+    "code": 73,
+    "wind": 4.4,
     "model_snow_depth_cm": 5,
-    "snow24_cm": 4.5,
+    "snow24_cm": 4.6,
     "days": [
      {
       "date": "2026-12-19",
       "code": 75,
       "tmax": 2.1,
-      "tmin": -2.3,
-      "snow_cm": 4.76,
+      "tmin": -1.6,
+      "snow_cm": 4.97,
       "pop": 98
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": -2.3,
-      "tmin": -5.8,
-      "snow_cm": 13.09,
+      "tmax": -1.6,
+      "tmin": -5.7,
+      "snow_cm": 13.37,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": -1.0,
-      "tmin": -6.3,
-      "snow_cm": 0.7,
-      "pop": 92
+      "tmin": -6.2,
+      "snow_cm": 0.49,
+      "pop": 94
      }
     ]
    },
@@ -106,9 +106,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 1.6,
-    "code": 51,
-    "wind": 4.0,
+    "temp": 1.4,
+    "code": 53,
+    "wind": 4.3,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -116,25 +116,25 @@
       "date": "2026-12-19",
       "code": 61,
       "tmax": 4.4,
-      "tmin": -0.0,
+      "tmin": 0.6,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": -0.0,
+      "tmax": 0.6,
       "tmin": -3.2,
-      "snow_cm": 12.46,
+      "snow_cm": 12.53,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": 1.7,
-      "tmin": -3.6,
-      "snow_cm": 0.63,
-      "pop": 82
+      "tmin": -3.4,
+      "snow_cm": 0.56,
+      "pop": 80
      }
     ]
    },
@@ -156,9 +156,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 2.0,
+    "temp": 1.9,
     "code": 53,
-    "wind": 5.5,
+    "wind": 2.9,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -166,16 +166,16 @@
       "date": "2026-12-19",
       "code": 63,
       "tmax": 5.1,
-      "tmin": 0.3,
+      "tmin": 0.9,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": 0.3,
-      "tmin": -2.6,
-      "snow_cm": 8.82,
+      "tmax": 0.9,
+      "tmin": -2.7,
+      "snow_cm": 9.03,
       "pop": 100
      },
      {
@@ -183,8 +183,8 @@
       "code": 73,
       "tmax": 2.4,
       "tmin": -3.0,
-      "snow_cm": 0.7,
-      "pop": 90
+      "snow_cm": 0.49,
+      "pop": 86
      }
     ]
    },
@@ -208,33 +208,33 @@
    "weather": {
     "temp": 0.3,
     "code": 51,
-    "wind": 5.5,
+    "wind": 3.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-19",
-      "code": 73,
+      "code": 71,
       "tmax": 3.8,
-      "tmin": -1.0,
-      "snow_cm": 0.84,
+      "tmin": -0.5,
+      "snow_cm": 0.07,
       "pop": 100
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": -1.0,
+      "tmax": -0.5,
       "tmin": -3.9,
-      "snow_cm": 8.68,
+      "snow_cm": 9.1,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": 1.2,
-      "tmin": -4.4,
-      "snow_cm": 0.63,
-      "pop": 82
+      "tmin": -4.3,
+      "snow_cm": 0.49,
+      "pop": 80
      }
     ]
    },
@@ -258,7 +258,7 @@
    "weather": {
     "temp": 1.6,
     "code": 51,
-    "wind": 5.5,
+    "wind": 3.6,
     "model_snow_depth_cm": 3,
     "snow24_cm": 0,
     "days": [
@@ -266,25 +266,25 @@
       "date": "2026-12-19",
       "code": 61,
       "tmax": 5.1,
-      "tmin": 0.3,
+      "tmin": 0.8,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": 0.3,
+      "tmax": 0.8,
       "tmin": -2.6,
-      "snow_cm": 8.19,
+      "snow_cm": 8.54,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": 2.5,
-      "tmin": -3.1,
-      "snow_cm": 0.63,
-      "pop": 82
+      "tmin": -3.0,
+      "snow_cm": 0.49,
+      "pop": 80
      }
     ]
    },
@@ -308,33 +308,33 @@
    "weather": {
     "temp": 1.0,
     "code": 51,
-    "wind": 5.5,
+    "wind": 3.6,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-19",
-      "code": 73,
-      "tmax": 4.4,
-      "tmin": -0.3,
-      "snow_cm": 0.56,
+      "code": 61,
+      "tmax": 4.5,
+      "tmin": 0.2,
+      "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-20",
       "code": 75,
-      "tmax": -0.3,
+      "tmax": 0.2,
       "tmin": -3.3,
-      "snow_cm": 8.68,
+      "snow_cm": 9.03,
       "pop": 100
      },
      {
       "date": "2026-12-21",
       "code": 73,
       "tmax": 1.9,
-      "tmin": -3.7,
-      "snow_cm": 0.63,
-      "pop": 82
+      "tmin": -3.6,
+      "snow_cm": 0.49,
+      "pop": 80
      }
     ]
    },
