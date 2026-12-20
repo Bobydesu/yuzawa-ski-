@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T17:46+09:00",
+ "updated_at": "2026-12-20T18:39+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,9 +8,9 @@
    "weather": {
     "temp": -4.6,
     "code": 75,
-    "wind": 5.2,
-    "model_snow_depth_cm": 16,
-    "snow24_cm": 11.6,
+    "wind": 4.3,
+    "model_snow_depth_cm": 15,
+    "snow24_cm": 12.6,
     "days": [
      {
       "date": "2026-12-20",
@@ -58,9 +58,9 @@
    "weather": {
     "temp": -5.3,
     "code": 75,
-    "wind": 5.2,
-    "model_snow_depth_cm": 16,
-    "snow24_cm": 11.6,
+    "wind": 4.3,
+    "model_snow_depth_cm": 15,
+    "snow24_cm": 12.6,
     "days": [
      {
       "date": "2026-12-20",
@@ -108,9 +108,9 @@
    "weather": {
     "temp": -2.7,
     "code": 75,
-    "wind": 4.1,
-    "model_snow_depth_cm": 9,
-    "snow24_cm": 10.8,
+    "wind": 3.4,
+    "model_snow_depth_cm": 8,
+    "snow24_cm": 11.9,
     "days": [
      {
       "date": "2026-12-20",
@@ -158,9 +158,9 @@
    "weather": {
     "temp": -2.2,
     "code": 75,
-    "wind": 5.2,
-    "model_snow_depth_cm": 7,
-    "snow24_cm": 9.2,
+    "wind": 4.3,
+    "model_snow_depth_cm": 8,
+    "snow24_cm": 10.2,
     "days": [
      {
       "date": "2026-12-20",
@@ -192,11 +192,12 @@
    "info_fetched_at": null,
    "info_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f",
    "crowd": {
-    "score": 50,
-    "level": 2,
-    "label": "ふつう",
+    "score": 60,
+    "level": 3,
+    "label": "やや混雑",
     "reasons": [
      "土日祝",
+     "新雪",
      "雨予報"
     ]
    }
@@ -208,9 +209,9 @@
    "weather": {
     "temp": -3.4,
     "code": 75,
-    "wind": 3.7,
-    "model_snow_depth_cm": 7,
-    "snow24_cm": 9.8,
+    "wind": 3.2,
+    "model_snow_depth_cm": 8,
+    "snow24_cm": 10.8,
     "days": [
      {
       "date": "2026-12-20",
@@ -242,11 +243,12 @@
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
-    "score": 60,
+    "score": 70,
     "level": 3,
     "label": "やや混雑",
     "reasons": [
-     "土日祝"
+     "土日祝",
+     "新雪"
     ]
    }
   },
@@ -257,9 +259,9 @@
    "weather": {
     "temp": -2.1,
     "code": 75,
-    "wind": 3.7,
-    "model_snow_depth_cm": 14,
-    "snow24_cm": 8.8,
+    "wind": 3.2,
+    "model_snow_depth_cm": 15,
+    "snow24_cm": 9.8,
     "days": [
      {
       "date": "2026-12-20",
@@ -306,9 +308,9 @@
    "weather": {
     "temp": -2.8,
     "code": 75,
-    "wind": 3.7,
-    "model_snow_depth_cm": 7,
-    "snow24_cm": 9.2,
+    "wind": 3.2,
+    "model_snow_depth_cm": 8,
+    "snow24_cm": 10.2,
     "days": [
      {
       "date": "2026-12-20",
@@ -340,11 +342,12 @@
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
-    "score": 60,
+    "score": 70,
     "level": 3,
     "label": "やや混雑",
     "reasons": [
-     "土日祝"
+     "土日祝",
+     "新雪"
     ]
    }
   }
