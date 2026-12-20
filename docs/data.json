@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T11:44+09:00",
+ "updated_at": "2026-12-20T12:44+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,9 +8,9 @@
    "weather": {
     "temp": -4.0,
     "code": 73,
-    "wind": 8.0,
-    "model_snow_depth_cm": 11,
-    "snow24_cm": 4.4,
+    "wind": 6.9,
+    "model_snow_depth_cm": 12,
+    "snow24_cm": 5.0,
     "days": [
      {
       "date": "2026-12-20",
@@ -57,9 +57,9 @@
    "weather": {
     "temp": -4.6,
     "code": 73,
-    "wind": 8.0,
-    "model_snow_depth_cm": 11,
-    "snow24_cm": 4.5,
+    "wind": 6.9,
+    "model_snow_depth_cm": 12,
+    "snow24_cm": 5.0,
     "days": [
      {
       "date": "2026-12-20",
@@ -104,11 +104,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -1.7,
+    "temp": -1.8,
     "code": 73,
-    "wind": 6.4,
-    "model_snow_depth_cm": 5,
-    "snow24_cm": 3.9,
+    "wind": 5.1,
+    "model_snow_depth_cm": 6,
+    "snow24_cm": 4.3,
     "days": [
      {
       "date": "2026-12-20",
@@ -124,7 +124,7 @@
       "tmax": 1.8,
       "tmin": -3.0,
       "snow_cm": 0.98,
-      "pop": 96
+      "pop": 100
      },
      {
       "date": "2026-12-22",
@@ -132,7 +132,7 @@
       "tmax": 7.5,
       "tmin": -2.9,
       "snow_cm": 0.0,
-      "pop": 8
+      "pop": 6
      }
     ]
    },
@@ -153,11 +153,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -1.0,
+    "temp": -1.1,
     "code": 73,
-    "wind": 6.4,
-    "model_snow_depth_cm": 5,
-    "snow24_cm": 3.1,
+    "wind": 5.6,
+    "model_snow_depth_cm": 6,
+    "snow24_cm": 3.4,
     "days": [
      {
       "date": "2026-12-20",
@@ -181,7 +181,7 @@
       "tmax": 8.4,
       "tmin": -1.8,
       "snow_cm": 0.0,
-      "pop": 2
+      "pop": 4
      }
     ]
    },
@@ -205,9 +205,9 @@
    "weather": {
     "temp": -2.2,
     "code": 73,
-    "wind": 5.2,
-    "model_snow_depth_cm": 5,
-    "snow24_cm": 3.6,
+    "wind": 4.0,
+    "model_snow_depth_cm": 6,
+    "snow24_cm": 3.9,
     "days": [
      {
       "date": "2026-12-20",
@@ -223,7 +223,7 @@
       "tmax": 1.4,
       "tmin": -3.8,
       "snow_cm": 0.84,
-      "pop": 96
+      "pop": 100
      },
      {
       "date": "2026-12-22",
@@ -231,7 +231,7 @@
       "tmax": 7.4,
       "tmin": -3.9,
       "snow_cm": 0.0,
-      "pop": 8
+      "pop": 6
      }
     ]
    },
@@ -254,9 +254,9 @@
    "weather": {
     "temp": -0.9,
     "code": 73,
-    "wind": 5.2,
-    "model_snow_depth_cm": 12,
-    "snow24_cm": 2.6,
+    "wind": 4.0,
+    "model_snow_depth_cm": 13,
+    "snow24_cm": 2.9,
     "days": [
      {
       "date": "2026-12-20",
@@ -272,7 +272,7 @@
       "tmax": 2.7,
       "tmin": -2.5,
       "snow_cm": 0.84,
-      "pop": 96
+      "pop": 100
      },
      {
       "date": "2026-12-22",
@@ -280,7 +280,7 @@
       "tmax": 8.7,
       "tmin": -2.6,
       "snow_cm": 0.0,
-      "pop": 8
+      "pop": 6
      }
     ]
    },
@@ -301,11 +301,11 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -1.5,
+    "temp": -1.6,
     "code": 73,
-    "wind": 5.2,
-    "model_snow_depth_cm": 5,
-    "snow24_cm": 3.0,
+    "wind": 4.0,
+    "model_snow_depth_cm": 6,
+    "snow24_cm": 3.3,
     "days": [
      {
       "date": "2026-12-20",
@@ -321,7 +321,7 @@
       "tmax": 2.1,
       "tmin": -3.2,
       "snow_cm": 0.84,
-      "pop": 96
+      "pop": 100
      },
      {
       "date": "2026-12-22",
@@ -329,7 +329,7 @@
       "tmax": 8.0,
       "tmin": -3.2,
       "snow_cm": 0.0,
-      "pop": 8
+      "pop": 6
      }
     ]
    },
