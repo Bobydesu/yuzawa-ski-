@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-20T21:52+09:00",
+ "updated_at": "2026-12-20T22:57+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -4.8,
+    "temp": -4.7,
     "code": 73,
-    "wind": 4.4,
-    "model_snow_depth_cm": 18,
-    "snow24_cm": 14.9,
+    "wind": 3.5,
+    "model_snow_depth_cm": 19,
+    "snow24_cm": 15.3,
     "days": [
      {
       "date": "2026-12-20",
@@ -58,9 +58,9 @@
    "weather": {
     "temp": -5.4,
     "code": 73,
-    "wind": 4.4,
-    "model_snow_depth_cm": 18,
-    "snow24_cm": 14.9,
+    "wind": 3.5,
+    "model_snow_depth_cm": 19,
+    "snow24_cm": 15.3,
     "days": [
      {
       "date": "2026-12-20",
@@ -106,11 +106,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -2.9,
+    "temp": -2.8,
     "code": 73,
-    "wind": 3.3,
+    "wind": 2.4,
     "model_snow_depth_cm": 11,
-    "snow24_cm": 14.5,
+    "snow24_cm": 15.0,
     "days": [
      {
       "date": "2026-12-20",
@@ -140,7 +140,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 70,
     "level": 3,
@@ -156,11 +156,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -2.4,
+    "temp": -2.3,
     "code": 73,
-    "wind": 4.7,
+    "wind": 3.1,
     "model_snow_depth_cm": 11,
-    "snow24_cm": 12.7,
+    "snow24_cm": 13.1,
     "days": [
      {
       "date": "2026-12-20",
@@ -209,9 +209,9 @@
    "weather": {
     "temp": -3.5,
     "code": 73,
-    "wind": 3.3,
+    "wind": 2.6,
     "model_snow_depth_cm": 11,
-    "snow24_cm": 13.4,
+    "snow24_cm": 13.9,
     "days": [
      {
       "date": "2026-12-20",
@@ -259,9 +259,9 @@
    "weather": {
     "temp": -2.2,
     "code": 73,
-    "wind": 3.3,
-    "model_snow_depth_cm": 17,
-    "snow24_cm": 12.5,
+    "wind": 2.6,
+    "model_snow_depth_cm": 18,
+    "snow24_cm": 12.9,
     "days": [
      {
       "date": "2026-12-20",
@@ -309,9 +309,9 @@
    "weather": {
     "temp": -2.9,
     "code": 73,
-    "wind": 3.3,
+    "wind": 2.6,
     "model_snow_depth_cm": 11,
-    "snow24_cm": 12.9,
+    "snow24_cm": 13.3,
     "days": [
      {
       "date": "2026-12-20",
@@ -341,7 +341,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
+   "info_error": "<urlopen error timed out>",
    "crowd": {
     "score": 70,
     "level": 3,
