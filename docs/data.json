@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T00:53+09:00",
+ "updated_at": "2026-12-22T01:53+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,9 +8,9 @@
    "weather": {
     "temp": -4.5,
     "code": 0,
-    "wind": 4.3,
+    "wind": 5.8,
     "model_snow_depth_cm": 20,
-    "snow24_cm": 0.2,
+    "snow24_cm": 0.1,
     "days": [
      {
       "date": "2026-12-22",
@@ -57,9 +57,9 @@
    "weather": {
     "temp": -5.1,
     "code": 0,
-    "wind": 4.3,
+    "wind": 5.8,
     "model_snow_depth_cm": 20,
-    "snow24_cm": 0.2,
+    "snow24_cm": 0.1,
     "days": [
      {
       "date": "2026-12-22",
@@ -104,9 +104,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -2.7,
+    "temp": -2.0,
     "code": 0,
-    "wind": 6.9,
+    "wind": 6.8,
     "model_snow_depth_cm": 5,
     "snow24_cm": 0.1,
     "days": [
@@ -153,7 +153,7 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 0.5,
+    "temp": 0.9,
     "code": 0,
     "wind": 6.4,
     "model_snow_depth_cm": 5,
@@ -202,9 +202,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -2.8,
+    "temp": -2.4,
     "code": 0,
-    "wind": 7.6,
+    "wind": 6.8,
     "model_snow_depth_cm": 5,
     "snow24_cm": 0.1,
     "days": [
@@ -251,9 +251,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -1.5,
+    "temp": -1.1,
     "code": 0,
-    "wind": 7.6,
+    "wind": 6.8,
     "model_snow_depth_cm": 8,
     "snow24_cm": 0.1,
     "days": [
@@ -300,9 +300,9 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -2.2,
+    "temp": -1.8,
     "code": 0,
-    "wind": 7.6,
+    "wind": 6.8,
     "model_snow_depth_cm": 5,
     "snow24_cm": 0.1,
     "days": [
@@ -334,7 +334,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 20,
     "level": 1,
