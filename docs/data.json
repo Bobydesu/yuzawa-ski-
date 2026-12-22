@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-23T06:41+09:00",
+ "updated_at": "2026-12-23T07:43+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -0.4,
+    "temp": -0.1,
     "code": 0,
-    "wind": 2.9,
-    "model_snow_depth_cm": 16,
+    "wind": 3.8,
+    "model_snow_depth_cm": 13,
     "snow24_cm": 0,
     "days": [
      {
@@ -55,10 +55,10 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -1.1,
+    "temp": -0.8,
     "code": 0,
-    "wind": 2.9,
-    "model_snow_depth_cm": 16,
+    "wind": 3.8,
+    "model_snow_depth_cm": 13,
     "snow24_cm": 0,
     "days": [
      {
@@ -104,10 +104,10 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 0.8,
+    "temp": 1.6,
     "code": 0,
-    "wind": 5.7,
-    "model_snow_depth_cm": 1,
+    "wind": 5.5,
+    "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
@@ -153,10 +153,10 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 2.7,
+    "temp": 3.6,
     "code": 0,
-    "wind": 5.9,
-    "model_snow_depth_cm": 1,
+    "wind": 5.5,
+    "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
@@ -202,10 +202,10 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -1.0,
+    "temp": 0.1,
     "code": 0,
-    "wind": 6.9,
-    "model_snow_depth_cm": 1,
+    "wind": 6.8,
+    "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
@@ -251,10 +251,10 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 0.3,
+    "temp": 1.4,
     "code": 0,
-    "wind": 6.9,
-    "model_snow_depth_cm": 3,
+    "wind": 6.8,
+    "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
      {
@@ -300,10 +300,10 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -0.4,
+    "temp": 0.8,
     "code": 0,
-    "wind": 6.9,
-    "model_snow_depth_cm": 1,
+    "wind": 6.8,
+    "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
