@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T12:53+09:00",
+ "updated_at": "2026-12-22T13:55+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 4.0,
+    "temp": 3.9,
     "code": 1,
-    "wind": 5.1,
+    "wind": 4.7,
     "model_snow_depth_cm": 17,
     "snow24_cm": 0,
     "days": [
@@ -57,7 +57,7 @@
    "weather": {
     "temp": 3.3,
     "code": 1,
-    "wind": 5.1,
+    "wind": 4.7,
     "model_snow_depth_cm": 17,
     "snow24_cm": 0,
     "days": [
@@ -104,9 +104,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 6.3,
+    "temp": 6.2,
     "code": 1,
-    "wind": 5.5,
+    "wind": 5.1,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -155,7 +155,7 @@
    "weather": {
     "temp": 6.9,
     "code": 1,
-    "wind": 5.0,
+    "wind": 4.5,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -204,7 +204,7 @@
    "weather": {
     "temp": 5.8,
     "code": 1,
-    "wind": 5.3,
+    "wind": 5.2,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
@@ -253,7 +253,7 @@
    "weather": {
     "temp": 7.1,
     "code": 1,
-    "wind": 5.3,
+    "wind": 5.2,
     "model_snow_depth_cm": 4,
     "snow24_cm": 0,
     "days": [
@@ -302,7 +302,7 @@
    "weather": {
     "temp": 6.5,
     "code": 1,
-    "wind": 5.3,
+    "wind": 5.2,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
