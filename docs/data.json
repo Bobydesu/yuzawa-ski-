@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T21:58+09:00",
+ "updated_at": "2026-12-22T23:05+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -0.6,
+    "temp": -0.5,
     "code": 1,
-    "wind": 6.8,
+    "wind": 6.5,
     "model_snow_depth_cm": 16,
     "snow24_cm": 0,
     "days": [
@@ -57,7 +57,7 @@
    "weather": {
     "temp": -1.2,
     "code": 1,
-    "wind": 6.8,
+    "wind": 6.5,
     "model_snow_depth_cm": 16,
     "snow24_cm": 0,
     "days": [
@@ -153,9 +153,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 3.1,
+    "temp": 3.2,
     "code": 1,
-    "wind": 5.6,
+    "wind": 6.0,
     "model_snow_depth_cm": 1,
     "snow24_cm": 0,
     "days": [
