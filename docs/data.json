@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-23T18:54+09:00",
+ "updated_at": "2026-12-23T19:51+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": 2.9,
+    "temp": 3.1,
     "code": 3,
-    "wind": 5.8,
+    "wind": 6.9,
     "model_snow_depth_cm": 11,
     "snow24_cm": 0,
     "days": [
@@ -55,9 +55,9 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 2.2,
+    "temp": 2.5,
     "code": 3,
-    "wind": 5.8,
+    "wind": 6.9,
     "model_snow_depth_cm": 11,
     "snow24_cm": 0,
     "days": [
@@ -104,9 +104,9 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": 4.7,
+    "temp": 4.9,
     "code": 3,
-    "wind": 4.6,
+    "wind": 5.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -153,9 +153,9 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 5.4,
-    "code": 2,
-    "wind": 4.1,
+    "temp": 5.9,
+    "code": 3,
+    "wind": 5.8,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -202,9 +202,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": 3.8,
+    "temp": 3.7,
     "code": 3,
-    "wind": 5.0,
+    "wind": 5.4,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
@@ -251,9 +251,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": 5.1,
+    "temp": 5.0,
     "code": 3,
-    "wind": 5.0,
+    "wind": 5.4,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
@@ -302,7 +302,7 @@
    "weather": {
     "temp": 4.4,
     "code": 3,
-    "wind": 5.0,
+    "wind": 5.4,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
