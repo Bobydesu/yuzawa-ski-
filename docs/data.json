@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T02:49+09:00",
+ "updated_at": "2026-12-24T03:54+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -7,25 +7,25 @@
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
     "temp": 1.1,
-    "code": 53,
-    "wind": 1.1,
+    "code": 55,
+    "wind": 2.5,
     "model_snow_depth_cm": 13,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
-      "code": 71,
-      "tmax": 3.9,
-      "tmin": -0.5,
-      "snow_cm": 0.07,
+      "code": 61,
+      "tmax": 4.5,
+      "tmin": -0.7,
+      "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 73,
-      "tmax": 1.2,
-      "tmin": -1.1,
-      "snow_cm": 0.49,
+      "code": 61,
+      "tmax": 1.4,
+      "tmin": -1.3,
+      "snow_cm": 0.0,
       "pop": 100
      },
      {
@@ -56,26 +56,26 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": 0.5,
-    "code": 53,
-    "wind": 1.1,
+    "temp": 0.4,
+    "code": 55,
+    "wind": 2.5,
     "model_snow_depth_cm": 13,
-    "snow24_cm": 0,
+    "snow24_cm": 0.8,
     "days": [
      {
       "date": "2026-12-24",
       "code": 73,
-      "tmax": 3.2,
-      "tmin": -1.1,
-      "snow_cm": 0.42,
+      "tmax": 3.9,
+      "tmin": -1.4,
+      "snow_cm": 0.77,
       "pop": 100
      },
      {
       "date": "2026-12-25",
       "code": 75,
-      "tmax": 0.6,
-      "tmin": -1.7,
-      "snow_cm": 1.54,
+      "tmax": 0.8,
+      "tmin": -2.0,
+      "snow_cm": 2.1,
       "pop": 100
      },
      {
@@ -107,24 +107,24 @@
    "site": "https://gala.co.jp/",
    "weather": {
     "temp": 3.0,
-    "code": 53,
-    "wind": 2.3,
+    "code": 55,
+    "wind": 2.0,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
-      "code": 61,
-      "tmax": 6.3,
-      "tmin": 1.3,
+      "code": 63,
+      "tmax": 6.7,
+      "tmin": 1.2,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 61,
-      "tmax": 3.4,
-      "tmin": 0.2,
+      "code": 53,
+      "tmax": 3.8,
+      "tmin": 0.1,
       "snow_cm": 0.0,
       "pop": 100
      },
@@ -158,23 +158,23 @@
    "weather": {
     "temp": 4.1,
     "code": 55,
-    "wind": 6.1,
+    "wind": 6.5,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
-      "code": 61,
-      "tmax": 6.8,
-      "tmin": 1.5,
+      "code": 63,
+      "tmax": 6.9,
+      "tmin": 1.6,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 61,
+      "code": 53,
       "tmax": 5.2,
-      "tmin": 0.4,
+      "tmin": 0.7,
       "snow_cm": 0.0,
       "pop": 100
      },
@@ -208,24 +208,24 @@
    "weather": {
     "temp": 2.4,
     "code": 55,
-    "wind": 4.3,
+    "wind": 4.7,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
       "code": 61,
-      "tmax": 5.9,
-      "tmin": 0.7,
+      "tmax": 6.0,
+      "tmin": 0.4,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 75,
-      "tmax": 3.1,
-      "tmin": -1.0,
-      "snow_cm": 1.19,
+      "code": 73,
+      "tmax": 3.2,
+      "tmin": -0.7,
+      "snow_cm": 0.35,
       "pop": 100
      },
      {
@@ -258,23 +258,23 @@
    "weather": {
     "temp": 3.7,
     "code": 55,
-    "wind": 4.3,
+    "wind": 4.7,
     "model_snow_depth_cm": 2,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
       "code": 61,
-      "tmax": 7.2,
-      "tmin": 2.0,
+      "tmax": 7.3,
+      "tmin": 1.7,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 61,
-      "tmax": 4.4,
-      "tmin": 0.3,
+      "code": 53,
+      "tmax": 4.5,
+      "tmin": 0.6,
       "snow_cm": 0.0,
       "pop": 100
      },
@@ -308,24 +308,24 @@
    "weather": {
     "temp": 3.1,
     "code": 55,
-    "wind": 4.3,
+    "wind": 4.7,
     "model_snow_depth_cm": 0,
     "snow24_cm": 0,
     "days": [
      {
       "date": "2026-12-24",
       "code": 61,
-      "tmax": 6.5,
-      "tmin": 1.3,
+      "tmax": 6.7,
+      "tmin": 1.1,
       "snow_cm": 0.0,
       "pop": 100
      },
      {
       "date": "2026-12-25",
-      "code": 75,
-      "tmax": 3.8,
-      "tmin": -0.3,
-      "snow_cm": 1.19,
+      "code": 53,
+      "tmax": 3.9,
+      "tmin": -0.0,
+      "snow_cm": 0.0,
       "pop": 100
      },
      {
