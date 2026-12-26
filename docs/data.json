@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:57+09:00",
+ "updated_at": "2026-12-26T16:57+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -38,6 +38,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 503 api.open-meteo.com: {\"reason\":\"The service is overloaded\",\"error\":true}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -89,6 +90,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 503 api.open-meteo.com: {\"error\":true,\"reason\":\"The service is overloaded\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
@@ -139,6 +141,7 @@
      }
     ]
    },
+   "weather_error": "HTTP 503 api.open-meteo.com: {\"error\":true,\"reason\":\"The service is overloaded\"}",
    "info": null,
    "info_fetched_at": null,
    "info_error": "<urlopen error timed out>",
@@ -158,11 +161,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -4.4,
+    "temp": -4.6,
     "code": 73,
-    "wind": 9.2,
-    "model_snow_depth_cm": 20,
-    "snow24_cm": 20.3,
+    "wind": 7.9,
+    "model_snow_depth_cm": 21,
+    "snow24_cm": 21.1,
     "days": [
      {
       "date": "2026-12-26",
@@ -209,11 +212,11 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -5.6,
+    "temp": -5.9,
     "code": 73,
-    "wind": 9.1,
-    "model_snow_depth_cm": 20,
-    "snow24_cm": 17.4,
+    "wind": 7.7,
+    "model_snow_depth_cm": 21,
+    "snow24_cm": 18.1,
     "days": [
      {
       "date": "2026-12-26",
@@ -260,11 +263,11 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -4.3,
+    "temp": -4.6,
     "code": 73,
-    "wind": 9.1,
-    "model_snow_depth_cm": 28,
-    "snow24_cm": 16.6,
+    "wind": 7.7,
+    "model_snow_depth_cm": 27,
+    "snow24_cm": 17.3,
     "days": [
      {
       "date": "2026-12-26",
@@ -311,11 +314,11 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -4.9,
+    "temp": -5.2,
     "code": 73,
-    "wind": 9.1,
-    "model_snow_depth_cm": 20,
-    "snow24_cm": 16.6,
+    "wind": 7.7,
+    "model_snow_depth_cm": 21,
+    "snow24_cm": 17.3,
     "days": [
      {
       "date": "2026-12-26",
@@ -345,7 +348,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
+   "info_error": "<urlopen error timed out>",
    "crowd": {
     "score": 70,
     "level": 3,
