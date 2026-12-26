@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-26T10:01+09:00",
+ "updated_at": "2026-12-26T10:59+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -6.0,
+    "temp": -5.9,
     "code": 73,
-    "wind": 14.5,
+    "wind": 13.8,
     "model_snow_depth_cm": 28,
     "snow24_cm": 10.9,
     "days": [
@@ -59,7 +59,7 @@
    "weather": {
     "temp": -6.6,
     "code": 73,
-    "wind": 14.5,
+    "wind": 13.8,
     "model_snow_depth_cm": 28,
     "snow24_cm": 11.1,
     "days": [
@@ -109,7 +109,7 @@
    "weather": {
     "temp": -3.8,
     "code": 75,
-    "wind": 12.2,
+    "wind": 12.0,
     "model_snow_depth_cm": 16,
     "snow24_cm": 10.8,
     "days": [
@@ -160,7 +160,7 @@
    "weather": {
     "temp": -3.2,
     "code": 75,
-    "wind": 11.2,
+    "wind": 10.9,
     "model_snow_depth_cm": 16,
     "snow24_cm": 13.2,
     "days": [
@@ -209,9 +209,9 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -4.4,
+    "temp": -4.3,
     "code": 75,
-    "wind": 11.2,
+    "wind": 10.5,
     "model_snow_depth_cm": 16,
     "snow24_cm": 11.0,
     "days": [
@@ -260,9 +260,9 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -3.1,
+    "temp": -3.0,
     "code": 75,
-    "wind": 11.2,
+    "wind": 10.5,
     "model_snow_depth_cm": 24,
     "snow24_cm": 10.2,
     "days": [
@@ -313,7 +313,7 @@
    "weather": {
     "temp": -3.7,
     "code": 75,
-    "wind": 11.2,
+    "wind": 10.5,
     "model_snow_depth_cm": 16,
     "snow24_cm": 10.2,
     "days": [
