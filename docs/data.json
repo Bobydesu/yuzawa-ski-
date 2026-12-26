@@ -1,32 +1,24 @@
 {
- "updated_at": "2026-12-26T23:38+09:00",
+ "updated_at": "2026-12-27T00:38+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -9.1,
-    "code": 71,
-    "wind": 2.3,
-    "model_snow_depth_cm": 31,
-    "snow24_cm": 16.4,
+    "temp": -9.0,
+    "code": 73,
+    "wind": 2.4,
+    "model_snow_depth_cm": 30,
+    "snow24_cm": 16.5,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 1.3,
-      "tmin": -9.2,
-      "snow_cm": 16.45,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -3.3,
       "tmin": -10.1,
       "snow_cm": 0.56,
-      "pop": 45
+      "pop": 39
      },
      {
       "date": "2026-12-28",
@@ -34,7 +26,15 @@
       "tmax": 2.7,
       "tmin": -6.2,
       "snow_cm": 0.07,
-      "pop": 14
+      "pop": 24
+     },
+     {
+      "date": "2026-12-29",
+      "code": 86,
+      "tmax": 0.6,
+      "tmin": -5.2,
+      "snow_cm": 4.8,
+      "pop": 84
      }
     ]
    },
@@ -47,8 +47,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   },
@@ -57,27 +56,19 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -9.8,
-    "code": 71,
-    "wind": 2.3,
-    "model_snow_depth_cm": 31,
-    "snow24_cm": 16.6,
+    "temp": -9.7,
+    "code": 73,
+    "wind": 2.4,
+    "model_snow_depth_cm": 30,
+    "snow24_cm": 16.7,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 0.6,
-      "tmin": -9.9,
-      "snow_cm": 16.59,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -4.0,
       "tmin": -10.7,
       "snow_cm": 0.56,
-      "pop": 45
+      "pop": 39
      },
      {
       "date": "2026-12-28",
@@ -85,7 +76,15 @@
       "tmax": 2.1,
       "tmin": -6.8,
       "snow_cm": 0.07,
-      "pop": 14
+      "pop": 24
+     },
+     {
+      "date": "2026-12-29",
+      "code": 86,
+      "tmax": -0.0,
+      "tmin": -5.9,
+      "snow_cm": 5.29,
+      "pop": 84
      }
     ]
    },
@@ -93,9 +92,9 @@
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
-    "score": 80,
-    "level": 4,
-    "label": "混雑",
+    "score": 70,
+    "level": 3,
+    "label": "やや混雑",
     "reasons": [
      "土日祝",
      "新雪"
@@ -107,27 +106,19 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -6.8,
+    "temp": -6.6,
     "code": 73,
-    "wind": 0.7,
+    "wind": 2.4,
     "model_snow_depth_cm": 22,
-    "snow24_cm": 17.7,
+    "snow24_cm": 18.0,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 2.7,
-      "tmin": -6.8,
-      "snow_cm": 17.71,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -1.9,
       "tmin": -8.0,
       "snow_cm": 1.05,
-      "pop": 39
+      "pop": 25
      },
      {
       "date": "2026-12-28",
@@ -135,7 +126,15 @@
       "tmax": 5.3,
       "tmin": -4.3,
       "snow_cm": 0.07,
-      "pop": 76
+      "pop": 82
+     },
+     {
+      "date": "2026-12-29",
+      "code": 85,
+      "tmax": 2.4,
+      "tmin": -4.7,
+      "snow_cm": 3.34,
+      "pop": 100
      }
     ]
    },
@@ -148,8 +147,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   },
@@ -160,25 +158,17 @@
    "weather": {
     "temp": -5.7,
     "code": 73,
-    "wind": 1.4,
+    "wind": 1.6,
     "model_snow_depth_cm": 22,
-    "snow24_cm": 24.9,
+    "snow24_cm": 25.3,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 3.1,
-      "tmin": -6.1,
-      "snow_cm": 24.85,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -1.0,
       "tmin": -7.0,
       "snow_cm": 1.05,
-      "pop": 63
+      "pop": 42
      },
      {
       "date": "2026-12-28",
@@ -186,7 +176,15 @@
       "tmax": 6.1,
       "tmin": -1.4,
       "snow_cm": 0.0,
-      "pop": 73
+      "pop": 76
+     },
+     {
+      "date": "2026-12-29",
+      "code": 85,
+      "tmax": 3.2,
+      "tmin": -4.0,
+      "snow_cm": 3.06,
+      "pop": 95
      }
     ]
    },
@@ -199,8 +197,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   },
@@ -209,27 +206,19 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -7.2,
+    "temp": -7.1,
     "code": 73,
-    "wind": 1.5,
+    "wind": 2.6,
     "model_snow_depth_cm": 22,
-    "snow24_cm": 18.8,
+    "snow24_cm": 19.3,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 1.9,
-      "tmin": -7.2,
-      "snow_cm": 18.83,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -2.5,
       "tmin": -9.0,
       "snow_cm": 1.47,
-      "pop": 39
+      "pop": 25
      },
      {
       "date": "2026-12-28",
@@ -237,7 +226,15 @@
       "tmax": 4.9,
       "tmin": -5.4,
       "snow_cm": 0.0,
-      "pop": 76
+      "pop": 82
+     },
+     {
+      "date": "2026-12-29",
+      "code": 85,
+      "tmax": 2.1,
+      "tmin": -5.3,
+      "snow_cm": 3.62,
+      "pop": 100
      }
     ]
    },
@@ -250,8 +247,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   },
@@ -260,27 +256,19 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -5.9,
+    "temp": -5.8,
     "code": 73,
-    "wind": 1.5,
+    "wind": 2.6,
     "model_snow_depth_cm": 27,
-    "snow24_cm": 18.1,
+    "snow24_cm": 18.6,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 3.2,
-      "tmin": -5.9,
-      "snow_cm": 18.06,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -1.2,
       "tmin": -7.7,
       "snow_cm": 1.47,
-      "pop": 39
+      "pop": 25
      },
      {
       "date": "2026-12-28",
@@ -288,7 +276,15 @@
       "tmax": 6.2,
       "tmin": -4.1,
       "snow_cm": 0.0,
-      "pop": 76
+      "pop": 82
+     },
+     {
+      "date": "2026-12-29",
+      "code": 86,
+      "tmax": 3.6,
+      "tmin": -3.5,
+      "snow_cm": 3.71,
+      "pop": 100
      }
     ]
    },
@@ -301,8 +297,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   },
@@ -313,25 +308,17 @@
    "weather": {
     "temp": -6.5,
     "code": 73,
-    "wind": 1.5,
+    "wind": 2.6,
     "model_snow_depth_cm": 22,
-    "snow24_cm": 18.1,
+    "snow24_cm": 18.6,
     "days": [
-     {
-      "date": "2026-12-26",
-      "code": 75,
-      "tmax": 2.5,
-      "tmin": -6.6,
-      "snow_cm": 18.06,
-      "pop": 100
-     },
      {
       "date": "2026-12-27",
       "code": 73,
       "tmax": -1.8,
       "tmin": -8.3,
       "snow_cm": 1.47,
-      "pop": 39
+      "pop": 25
      },
      {
       "date": "2026-12-28",
@@ -339,7 +326,15 @@
       "tmax": 5.6,
       "tmin": -4.7,
       "snow_cm": 0.0,
-      "pop": 76
+      "pop": 82
+     },
+     {
+      "date": "2026-12-29",
+      "code": 85,
+      "tmax": 2.7,
+      "tmin": -4.7,
+      "snow_cm": 3.62,
+      "pop": 100
      }
     ]
    },
@@ -352,8 +347,7 @@
     "label": "やや混雑",
     "reasons": [
      "土日祝",
-     "新雪",
-     "雨予報"
+     "新雪"
     ]
    }
   }
