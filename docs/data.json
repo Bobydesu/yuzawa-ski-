@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-26T18:41+09:00",
+ "updated_at": "2026-12-26T19:39+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -7.6,
+    "temp": -7.7,
     "code": 73,
-    "wind": 9.1,
+    "wind": 7.4,
     "model_snow_depth_cm": 31,
-    "snow24_cm": 19.2,
+    "snow24_cm": 19.9,
     "days": [
      {
       "date": "2026-12-26",
@@ -57,11 +57,11 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -8.3,
+    "temp": -8.4,
     "code": 73,
-    "wind": 9.1,
+    "wind": 7.4,
     "model_snow_depth_cm": 31,
-    "snow24_cm": 19.3,
+    "snow24_cm": 20.1,
     "days": [
      {
       "date": "2026-12-26",
@@ -107,11 +107,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -5.5,
+    "temp": -5.6,
     "code": 75,
-    "wind": 7.3,
+    "wind": 6.2,
     "model_snow_depth_cm": 21,
-    "snow24_cm": 19.9,
+    "snow24_cm": 20.8,
     "days": [
      {
       "date": "2026-12-26",
@@ -158,11 +158,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -5.0,
+    "temp": -5.1,
     "code": 75,
-    "wind": 6.5,
+    "wind": 5.6,
     "model_snow_depth_cm": 21,
-    "snow24_cm": 22.9,
+    "snow24_cm": 23.9,
     "days": [
      {
       "date": "2026-12-26",
@@ -209,11 +209,11 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -6.1,
-    "code": 73,
-    "wind": 6.5,
+    "temp": -6.2,
+    "code": 75,
+    "wind": 5.7,
     "model_snow_depth_cm": 21,
-    "snow24_cm": 19.3,
+    "snow24_cm": 20.1,
     "days": [
      {
       "date": "2026-12-26",
@@ -260,11 +260,11 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -4.8,
-    "code": 73,
-    "wind": 6.5,
+    "temp": -4.9,
+    "code": 75,
+    "wind": 5.7,
     "model_snow_depth_cm": 28,
-    "snow24_cm": 18.6,
+    "snow24_cm": 19.3,
     "days": [
      {
       "date": "2026-12-26",
@@ -312,10 +312,10 @@
    "site": "https://www.kandatsu.com/",
    "weather": {
     "temp": -5.5,
-    "code": 73,
-    "wind": 6.5,
+    "code": 75,
+    "wind": 5.7,
     "model_snow_depth_cm": 21,
-    "snow24_cm": 18.6,
+    "snow24_cm": 19.3,
     "days": [
      {
       "date": "2026-12-26",
