@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-28T08:37+09:00",
+ "updated_at": "2026-12-28T10:10+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -4.0,
+    "temp": -0.6,
     "code": 0,
-    "wind": 6.5,
-    "model_snow_depth_cm": 29,
+    "wind": 6.4,
+    "model_snow_depth_cm": 28,
     "snow24_cm": 0.8,
     "days": [
      {
       "date": "2026-12-28",
       "code": 73,
-      "tmax": 2.3,
-      "tmin": -5.8,
-      "snow_cm": 0.77,
+      "tmax": 2.5,
+      "tmin": -5.5,
+      "snow_cm": 1.61,
       "pop": 31
      },
      {
       "date": "2026-12-29",
       "code": 75,
-      "tmax": 0.2,
+      "tmax": 0.4,
       "tmin": -4.7,
       "snow_cm": 6.3,
       "pop": 90
@@ -56,24 +56,24 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -4.7,
+    "temp": -1.2,
     "code": 0,
-    "wind": 6.5,
-    "model_snow_depth_cm": 29,
+    "wind": 6.4,
+    "model_snow_depth_cm": 28,
     "snow24_cm": 0.8,
     "days": [
      {
       "date": "2026-12-28",
       "code": 73,
-      "tmax": 1.6,
-      "tmin": -6.5,
-      "snow_cm": 0.77,
+      "tmax": 1.9,
+      "tmin": -6.2,
+      "snow_cm": 1.61,
       "pop": 31
      },
      {
       "date": "2026-12-29",
       "code": 75,
-      "tmax": -0.5,
+      "tmax": -0.3,
       "tmin": -5.4,
       "snow_cm": 6.37,
       "pop": 90
@@ -106,18 +106,18 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -1.2,
+    "temp": 2.4,
     "code": 0,
-    "wind": 5.8,
+    "wind": 5.4,
     "model_snow_depth_cm": 24,
     "snow24_cm": 1.0,
     "days": [
      {
       "date": "2026-12-28",
-      "code": 73,
-      "tmax": 4.7,
+      "code": 75,
+      "tmax": 5.0,
       "tmin": -3.8,
-      "snow_cm": 0.84,
+      "snow_cm": 2.24,
       "pop": 90
      },
      {
@@ -125,7 +125,7 @@
       "code": 75,
       "tmax": 2.4,
       "tmin": -2.8,
-      "snow_cm": 6.3,
+      "snow_cm": 5.53,
       "pop": 98
      },
      {
@@ -140,7 +140,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
@@ -157,16 +157,16 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": 0.4,
+    "temp": 3.2,
     "code": 0,
-    "wind": 5.5,
+    "wind": 7.1,
     "model_snow_depth_cm": 24,
     "snow24_cm": 0.8,
     "days": [
      {
       "date": "2026-12-28",
-      "code": 53,
-      "tmax": 5.3,
+      "code": 61,
+      "tmax": 5.6,
       "tmin": -1.5,
       "snow_cm": 0.0,
       "pop": 90
@@ -176,7 +176,7 @@
       "code": 75,
       "tmax": 3.0,
       "tmin": -2.3,
-      "snow_cm": 10.08,
+      "snow_cm": 8.4,
       "pop": 95
      },
      {
@@ -208,26 +208,26 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -2.8,
+    "temp": 1.7,
     "code": 0,
-    "wind": 6.1,
+    "wind": 4.8,
     "model_snow_depth_cm": 24,
     "snow24_cm": 1.0,
     "days": [
      {
       "date": "2026-12-28",
-      "code": 73,
-      "tmax": 4.3,
-      "tmin": -5.4,
-      "snow_cm": 0.63,
+      "code": 75,
+      "tmax": 4.5,
+      "tmin": -5.2,
+      "snow_cm": 1.82,
       "pop": 90
      },
      {
       "date": "2026-12-29",
       "code": 75,
-      "tmax": 1.8,
+      "tmax": 2.0,
       "tmin": -3.5,
-      "snow_cm": 10.43,
+      "snow_cm": 7.98,
       "pop": 98
      },
      {
@@ -259,26 +259,26 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -1.5,
+    "temp": 3.0,
     "code": 0,
-    "wind": 6.1,
+    "wind": 4.8,
     "model_snow_depth_cm": 24,
     "snow24_cm": 1.0,
     "days": [
      {
       "date": "2026-12-28",
-      "code": 73,
-      "tmax": 5.6,
-      "tmin": -4.1,
-      "snow_cm": 0.56,
+      "code": 61,
+      "tmax": 5.8,
+      "tmin": -3.9,
+      "snow_cm": 0.0,
       "pop": 90
      },
      {
       "date": "2026-12-29",
       "code": 75,
-      "tmax": 3.1,
+      "tmax": 3.3,
       "tmin": -2.2,
-      "snow_cm": 9.03,
+      "snow_cm": 3.64,
       "pop": 98
      },
      {
@@ -310,26 +310,26 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -2.2,
+    "temp": 2.3,
     "code": 0,
-    "wind": 6.1,
+    "wind": 4.8,
     "model_snow_depth_cm": 24,
     "snow24_cm": 1.0,
     "days": [
      {
       "date": "2026-12-28",
-      "code": 73,
-      "tmax": 4.9,
-      "tmin": -4.7,
-      "snow_cm": 0.63,
+      "code": 75,
+      "tmax": 5.1,
+      "tmin": -4.5,
+      "snow_cm": 1.82,
       "pop": 90
      },
      {
       "date": "2026-12-29",
       "code": 75,
-      "tmax": 2.4,
+      "tmax": 2.7,
       "tmin": -2.8,
-      "snow_cm": 9.45,
+      "snow_cm": 7.56,
       "pop": 98
      },
      {
@@ -344,7 +344,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 30,
     "level": 1,
