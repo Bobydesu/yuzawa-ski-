@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T05:49+09:00",
+ "updated_at": "2026-12-30T06:45+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,9 +8,9 @@
    "weather": {
     "temp": -4.4,
     "code": 75,
-    "wind": 11.0,
-    "model_snow_depth_cm": 52,
-    "snow24_cm": 21.3,
+    "wind": 10.6,
+    "model_snow_depth_cm": 53,
+    "snow24_cm": 22.6,
     "days": [
      {
       "date": "2026-12-30",
@@ -57,11 +57,11 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -5.0,
+    "temp": -5.1,
     "code": 75,
-    "wind": 11.0,
-    "model_snow_depth_cm": 52,
-    "snow24_cm": 21.3,
+    "wind": 10.6,
+    "model_snow_depth_cm": 53,
+    "snow24_cm": 22.6,
     "days": [
      {
       "date": "2026-12-30",
@@ -110,9 +110,9 @@
    "weather": {
     "temp": -2.5,
     "code": 75,
-    "wind": 9.4,
-    "model_snow_depth_cm": 39,
-    "snow24_cm": 22.0,
+    "wind": 9.1,
+    "model_snow_depth_cm": 40,
+    "snow24_cm": 23.1,
     "days": [
      {
       "date": "2026-12-30",
@@ -159,11 +159,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -2.0,
+    "temp": -2.2,
     "code": 75,
-    "wind": 8.9,
-    "model_snow_depth_cm": 39,
-    "snow24_cm": 21.4,
+    "wind": 8.4,
+    "model_snow_depth_cm": 40,
+    "snow24_cm": 22.5,
     "days": [
      {
       "date": "2026-12-30",
@@ -210,11 +210,11 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -3.2,
+    "temp": -3.3,
     "code": 75,
-    "wind": 8.2,
-    "model_snow_depth_cm": 39,
-    "snow24_cm": 20.9,
+    "wind": 7.5,
+    "model_snow_depth_cm": 40,
+    "snow24_cm": 21.8,
     "days": [
      {
       "date": "2026-12-30",
@@ -261,11 +261,11 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -1.9,
+    "temp": -2.0,
     "code": 75,
-    "wind": 8.2,
+    "wind": 7.5,
     "model_snow_depth_cm": 37,
-    "snow24_cm": 20.8,
+    "snow24_cm": 21.7,
     "days": [
      {
       "date": "2026-12-30",
@@ -314,9 +314,9 @@
    "weather": {
     "temp": -2.6,
     "code": 75,
-    "wind": 8.2,
-    "model_snow_depth_cm": 39,
-    "snow24_cm": 20.8,
+    "wind": 7.5,
+    "model_snow_depth_cm": 40,
+    "snow24_cm": 21.7,
     "days": [
      {
       "date": "2026-12-30",
