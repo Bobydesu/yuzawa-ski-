@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T06:45+09:00",
+ "updated_at": "2026-12-30T07:40+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -9,8 +9,8 @@
     "temp": -4.4,
     "code": 75,
     "wind": 10.6,
-    "model_snow_depth_cm": 53,
-    "snow24_cm": 22.6,
+    "model_snow_depth_cm": 54,
+    "snow24_cm": 24.1,
     "days": [
      {
       "date": "2026-12-30",
@@ -60,8 +60,8 @@
     "temp": -5.1,
     "code": 75,
     "wind": 10.6,
-    "model_snow_depth_cm": 53,
-    "snow24_cm": 22.6,
+    "model_snow_depth_cm": 54,
+    "snow24_cm": 24.1,
     "days": [
      {
       "date": "2026-12-30",
@@ -110,9 +110,9 @@
    "weather": {
     "temp": -2.5,
     "code": 75,
-    "wind": 9.1,
-    "model_snow_depth_cm": 40,
-    "snow24_cm": 23.1,
+    "wind": 9.0,
+    "model_snow_depth_cm": 41,
+    "snow24_cm": 24.4,
     "days": [
      {
       "date": "2026-12-30",
@@ -159,11 +159,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -2.2,
+    "temp": -2.3,
     "code": 75,
-    "wind": 8.4,
-    "model_snow_depth_cm": 40,
-    "snow24_cm": 22.5,
+    "wind": 8.3,
+    "model_snow_depth_cm": 41,
+    "snow24_cm": 23.8,
     "days": [
      {
       "date": "2026-12-30",
@@ -212,9 +212,9 @@
    "weather": {
     "temp": -3.3,
     "code": 75,
-    "wind": 7.5,
-    "model_snow_depth_cm": 40,
-    "snow24_cm": 21.8,
+    "wind": 7.3,
+    "model_snow_depth_cm": 41,
+    "snow24_cm": 22.7,
     "days": [
      {
       "date": "2026-12-30",
@@ -263,9 +263,9 @@
    "weather": {
     "temp": -2.0,
     "code": 75,
-    "wind": 7.5,
-    "model_snow_depth_cm": 37,
-    "snow24_cm": 21.7,
+    "wind": 7.3,
+    "model_snow_depth_cm": 38,
+    "snow24_cm": 22.6,
     "days": [
      {
       "date": "2026-12-30",
@@ -312,11 +312,11 @@
    "name": "かんだつ",
    "site": "https://www.kandatsu.com/",
    "weather": {
-    "temp": -2.6,
+    "temp": -2.7,
     "code": 75,
-    "wind": 7.5,
-    "model_snow_depth_cm": 40,
-    "snow24_cm": 21.7,
+    "wind": 7.3,
+    "model_snow_depth_cm": 41,
+    "snow24_cm": 22.6,
     "days": [
      {
       "date": "2026-12-30",
