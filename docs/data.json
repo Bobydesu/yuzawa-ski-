@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T21:56+09:00",
+ "updated_at": "2027-01-01T22:58+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,7 +8,7 @@
    "weather": {
     "temp": -8.8,
     "code": 71,
-    "wind": 14.3,
+    "wind": 13.0,
     "model_snow_depth_cm": 72,
     "snow24_cm": 16.2,
     "days": [
@@ -60,9 +60,9 @@
    "weather": {
     "temp": -9.4,
     "code": 71,
-    "wind": 14.3,
+    "wind": 13.0,
     "model_snow_depth_cm": 72,
-    "snow24_cm": 16.2,
+    "snow24_cm": 16.3,
     "days": [
      {
       "date": "2027-01-01",
@@ -110,11 +110,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -6.3,
+    "temp": -6.4,
     "code": 71,
-    "wind": 12.3,
-    "model_snow_depth_cm": 68,
-    "snow24_cm": 14.1,
+    "wind": 11.5,
+    "model_snow_depth_cm": 69,
+    "snow24_cm": 14.2,
     "days": [
      {
       "date": "2027-01-01",
@@ -162,11 +162,11 @@
    "name": "石打丸山",
    "site": "https://ishiuchimaruyama.com/",
    "weather": {
-    "temp": -5.5,
-    "code": 73,
-    "wind": 11.0,
-    "model_snow_depth_cm": 68,
-    "snow24_cm": 18.3,
+    "temp": -5.4,
+    "code": 2,
+    "wind": 8.9,
+    "model_snow_depth_cm": 69,
+    "snow24_cm": 18.6,
     "days": [
      {
       "date": "2027-01-01",
@@ -215,10 +215,10 @@
    "site": "https://www.yuzawakogen.com/",
    "weather": {
     "temp": -6.6,
-    "code": 71,
-    "wind": 10.9,
-    "model_snow_depth_cm": 68,
-    "snow24_cm": 18.3,
+    "code": 2,
+    "wind": 9.9,
+    "model_snow_depth_cm": 69,
+    "snow24_cm": 18.5,
     "days": [
      {
       "date": "2027-01-01",
@@ -267,10 +267,10 @@
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
     "temp": -5.3,
-    "code": 71,
-    "wind": 10.9,
+    "code": 2,
+    "wind": 9.9,
     "model_snow_depth_cm": 64,
-    "snow24_cm": 14.8,
+    "snow24_cm": 14.9,
     "days": [
      {
       "date": "2027-01-01",
@@ -319,10 +319,10 @@
    "site": "https://www.kandatsu.com/",
    "weather": {
     "temp": -5.9,
-    "code": 71,
-    "wind": 10.9,
-    "model_snow_depth_cm": 68,
-    "snow24_cm": 18.3,
+    "code": 2,
+    "wind": 9.9,
+    "model_snow_depth_cm": 69,
+    "snow24_cm": 18.5,
     "days": [
      {
       "date": "2027-01-01",
