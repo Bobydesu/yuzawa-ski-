@@ -1,16 +1,16 @@
 {
- "updated_at": "2027-01-02T20:37+09:00",
+ "updated_at": "2027-01-02T21:51+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -5.1,
+    "temp": -5.0,
     "code": 75,
-    "wind": 6.1,
+    "wind": 5.9,
     "model_snow_depth_cm": 77,
-    "snow24_cm": 9.3,
+    "snow24_cm": 10.7,
     "days": [
      {
       "date": "2027-01-02",
@@ -42,12 +42,13 @@
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
-    "score": 90,
+    "score": 100,
     "level": 4,
     "label": "混雑",
     "reasons": [
      "土日祝",
-     "年末年始"
+     "年末年始",
+     "新雪"
     ]
    }
   },
@@ -58,9 +59,9 @@
    "weather": {
     "temp": -5.7,
     "code": 75,
-    "wind": 6.1,
+    "wind": 5.9,
     "model_snow_depth_cm": 77,
-    "snow24_cm": 9.3,
+    "snow24_cm": 10.7,
     "days": [
      {
       "date": "2027-01-02",
@@ -92,12 +93,13 @@
    "info_fetched_at": null,
    "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
-    "score": 90,
+    "score": 100,
     "level": 4,
     "label": "混雑",
     "reasons": [
      "土日祝",
-     "年末年始"
+     "年末年始",
+     "新雪"
     ]
    }
   },
@@ -106,11 +108,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -3.1,
+    "temp": -3.0,
     "code": 75,
-    "wind": 6.6,
-    "model_snow_depth_cm": 83,
-    "snow24_cm": 12.2,
+    "wind": 6.5,
+    "model_snow_depth_cm": 84,
+    "snow24_cm": 13.7,
     "days": [
      {
       "date": "2027-01-02",
@@ -159,9 +161,9 @@
    "weather": {
     "temp": -2.5,
     "code": 75,
-    "wind": 6.9,
-    "model_snow_depth_cm": 83,
-    "snow24_cm": 21.7,
+    "wind": 6.7,
+    "model_snow_depth_cm": 84,
+    "snow24_cm": 22.4,
     "days": [
      {
       "date": "2027-01-02",
@@ -208,11 +210,11 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -3.7,
+    "temp": -3.6,
     "code": 75,
-    "wind": 6.8,
-    "model_snow_depth_cm": 83,
-    "snow24_cm": 18.2,
+    "wind": 7.2,
+    "model_snow_depth_cm": 84,
+    "snow24_cm": 19.0,
     "days": [
      {
       "date": "2027-01-02",
@@ -259,11 +261,11 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -2.4,
+    "temp": -2.3,
     "code": 75,
-    "wind": 6.8,
-    "model_snow_depth_cm": 77,
-    "snow24_cm": 18.2,
+    "wind": 7.2,
+    "model_snow_depth_cm": 78,
+    "snow24_cm": 19.0,
     "days": [
      {
       "date": "2027-01-02",
@@ -312,9 +314,9 @@
    "weather": {
     "temp": -3.0,
     "code": 75,
-    "wind": 6.8,
-    "model_snow_depth_cm": 83,
-    "snow24_cm": 18.2,
+    "wind": 7.2,
+    "model_snow_depth_cm": 84,
+    "snow24_cm": 19.0,
     "days": [
      {
       "date": "2027-01-02",
