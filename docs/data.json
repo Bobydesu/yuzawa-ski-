@@ -1,16 +1,16 @@
 {
- "updated_at": "2027-01-02T21:51+09:00",
+ "updated_at": "2027-01-02T22:48+09:00",
  "resorts": [
   {
    "id": "naeba",
    "name": "苗場",
    "site": "https://www.princehotels.co.jp/ski/naeba/",
    "weather": {
-    "temp": -5.0,
+    "temp": -5.1,
     "code": 75,
-    "wind": 5.9,
-    "model_snow_depth_cm": 77,
-    "snow24_cm": 10.7,
+    "wind": 7.4,
+    "model_snow_depth_cm": 78,
+    "snow24_cm": 12.2,
     "days": [
      {
       "date": "2027-01-02",
@@ -57,11 +57,11 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -5.7,
+    "temp": -5.8,
     "code": 75,
-    "wind": 5.9,
-    "model_snow_depth_cm": 77,
-    "snow24_cm": 10.7,
+    "wind": 7.4,
+    "model_snow_depth_cm": 78,
+    "snow24_cm": 12.2,
     "days": [
      {
       "date": "2027-01-02",
@@ -108,11 +108,11 @@
    "name": "GALA湯沢",
    "site": "https://gala.co.jp/",
    "weather": {
-    "temp": -3.0,
+    "temp": -3.1,
     "code": 75,
-    "wind": 6.5,
+    "wind": 6.7,
     "model_snow_depth_cm": 84,
-    "snow24_cm": 13.7,
+    "snow24_cm": 15.5,
     "days": [
      {
       "date": "2027-01-02",
@@ -161,9 +161,9 @@
    "weather": {
     "temp": -2.5,
     "code": 75,
-    "wind": 6.7,
+    "wind": 5.6,
     "model_snow_depth_cm": 84,
-    "snow24_cm": 22.4,
+    "snow24_cm": 23.7,
     "days": [
      {
       "date": "2027-01-02",
@@ -210,11 +210,11 @@
    "name": "湯沢高原",
    "site": "https://www.yuzawakogen.com/",
    "weather": {
-    "temp": -3.6,
+    "temp": -3.7,
     "code": 75,
-    "wind": 7.2,
+    "wind": 5.1,
     "model_snow_depth_cm": 84,
-    "snow24_cm": 19.0,
+    "snow24_cm": 20.6,
     "days": [
      {
       "date": "2027-01-02",
@@ -261,11 +261,11 @@
    "name": "湯沢中里",
    "site": "https://www.yuzawa-nakazato.com/",
    "weather": {
-    "temp": -2.3,
+    "temp": -2.4,
     "code": 75,
-    "wind": 7.2,
+    "wind": 5.1,
     "model_snow_depth_cm": 78,
-    "snow24_cm": 19.0,
+    "snow24_cm": 20.6,
     "days": [
      {
       "date": "2027-01-02",
@@ -314,9 +314,9 @@
    "weather": {
     "temp": -3.0,
     "code": 75,
-    "wind": 7.2,
+    "wind": 5.1,
     "model_snow_depth_cm": 84,
-    "snow24_cm": 19.0,
+    "snow24_cm": 20.6,
     "days": [
      {
       "date": "2027-01-02",
