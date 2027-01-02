@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T12:50+09:00",
+ "updated_at": "2027-01-02T13:51+09:00",
  "resorts": [
   {
    "id": "naeba",
@@ -8,9 +8,9 @@
    "weather": {
     "temp": -4.3,
     "code": 75,
-    "wind": 8.7,
+    "wind": 8.6,
     "model_snow_depth_cm": 75,
-    "snow24_cm": 15.6,
+    "snow24_cm": 14.3,
     "days": [
      {
       "date": "2027-01-02",
@@ -57,11 +57,11 @@
    "name": "かぐら",
    "site": "https://www.princehotels.co.jp/ski/kagura/",
    "weather": {
-    "temp": -4.9,
+    "temp": -5.0,
     "code": 75,
-    "wind": 8.7,
+    "wind": 8.6,
     "model_snow_depth_cm": 75,
-    "snow24_cm": 15.6,
+    "snow24_cm": 14.3,
     "days": [
      {
       "date": "2027-01-02",
@@ -111,8 +111,8 @@
     "temp": -2.5,
     "code": 75,
     "wind": 8.2,
-    "model_snow_depth_cm": 76,
-    "snow24_cm": 17.3,
+    "model_snow_depth_cm": 77,
+    "snow24_cm": 17.2,
     "days": [
      {
       "date": "2027-01-02",
@@ -142,7 +142,7 @@
    },
    "info": null,
    "info_fetched_at": null,
-   "info_error": "<urlopen error timed out>",
+   "info_error": "HTTP 400 api.anthropic.com: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to ",
    "crowd": {
     "score": 100,
     "level": 4,
@@ -161,9 +161,9 @@
    "weather": {
     "temp": -2.1,
     "code": 75,
-    "wind": 7.6,
-    "model_snow_depth_cm": 76,
-    "snow24_cm": 28.6,
+    "wind": 7.1,
+    "model_snow_depth_cm": 77,
+    "snow24_cm": 28.8,
     "days": [
      {
       "date": "2027-01-02",
@@ -212,9 +212,9 @@
    "weather": {
     "temp": -3.3,
     "code": 75,
-    "wind": 7.7,
-    "model_snow_depth_cm": 76,
-    "snow24_cm": 23.6,
+    "wind": 6.9,
+    "model_snow_depth_cm": 77,
+    "snow24_cm": 24.8,
     "days": [
      {
       "date": "2027-01-02",
@@ -263,9 +263,9 @@
    "weather": {
     "temp": -2.0,
     "code": 75,
-    "wind": 7.7,
-    "model_snow_depth_cm": 71,
-    "snow24_cm": 23.6,
+    "wind": 6.9,
+    "model_snow_depth_cm": 72,
+    "snow24_cm": 24.8,
     "days": [
      {
       "date": "2027-01-02",
@@ -314,9 +314,9 @@
    "weather": {
     "temp": -2.6,
     "code": 75,
-    "wind": 7.7,
-    "model_snow_depth_cm": 76,
-    "snow24_cm": 23.6,
+    "wind": 6.9,
+    "model_snow_depth_cm": 77,
+    "snow24_cm": 24.8,
     "days": [
      {
       "date": "2027-01-02",
